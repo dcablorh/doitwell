@@ -1827,4 +1827,69 @@ These are primarily static SVG icon families and resources, distinct from the an
 
 **Selection guide:** ASCII Magic and Efecto for character art and dither; Antlii and Constraint Systems for experimental graphics; Color4Bg for abstract animation loops; Repper for repeatable patterns; NodeBox for scalable generative artwork. Use original or authorized input media and check licenses/export constraints.
 
-**Current directory total:** 186 numbered resources and one unresolved earlier source link (https://t.co/DoLOPOKPtl). Seven new entries added, five existing resources cross-referenced; two existing entries enhanced with more specific URLs. Official public pages reviewed on 2026-12-25; Efecto and Constraint Systems had limited directly extractable content. No tools were installed, purchased or execution-tested.
+**Previous update:** 186 numbered resources and one unresolved earlier source link (https://t.co/DoLOPOKPtl). Seven new entries added, five existing resources cross-referenced; two existing entries enhanced with more specific URLs. Official public pages reviewed on 2026-12-25; Efecto and Constraint Systems had limited directly extractable content. No tools were installed, purchased or execution-tested.
+
+
+## Agent design skills: diagrams, frontend presentations, interface craft and visual workflows
+
+### 187 — Archify
+- **Repository:** https://github.com/tt-a1i/archify
+- **Category:** Agent skill for system architecture and interactive diagrams.
+- **Description:** Converts product ideas, plans and codebase evidence into interactive visual explanations, system maps, workflows and architecture walkthroughs.
+- **Use:** Document actual backend/frontend architecture and user journeys in greenfield planning, feature development and technical reviews. Verify depicted nodes, edges and data flows against source code and requirements; avoid invented topology.
+- **Status:** Official repository reviewed; installation and rendering not tested.
+
+### 188 — Diagram Design
+- **Repository:** https://github.com/cathrynlavery/diagram-design
+- **Website:** https://diagramdesign.dev/
+- **Category:** Editorial diagram and data visualization agent skill.
+- **Description:** Produces brand-adapted architecture maps, timelines, flowcharts, sequence diagrams, user journeys and chart formats using self-contained HTML/SVG. The original bookmark mentions 45 types; newer repository material lists 54, so treat the count as version-dependent.
+- **Use:** Create original visual explanations for product specs, technical reports, research, onboarding, pitch decks and documentation; validate labels, data and connections.
+- **Status:** Official author and repository metadata reviewed; exports not tested.
+
+### 189 — AI Website Cloner Template
+- **Repository:** https://github.com/JCodesMore/ai-website-cloner-template
+- **Category:** Agent-assisted authorized website migration and frontend reference analysis.
+- **Description:** Next.js/React template and agent workflow for rebuilding web experiences from a URL using browser inspection and verification.
+- **Use:** Migrate a website the user owns or has explicit permission to reproduce, recover an authorized legacy frontend, or study transferable layout and interaction principles for an original design. For third-party proprietary websites, do not reproduce their exact visual interface, branding or protected assets; design a distinct experience instead.
+- **Requirements:** Consult the current repository prerequisites, dependencies and asset rights; browser access may be required.
+- **Status:** Repository README inspected; no cloning, code execution or asset extraction performed.
+
+### 190 — Frontend Slides
+- **Repository:** https://github.com/zarazhangrui/frontend-slides
+- **Skill:** https://github.com/zarazhangrui/frontend-slides/blob/main/SKILL.md
+- **Category:** Browser-native HTML presentation design skill.
+- **Description:** Guides agents in authoring animated HTML presentations, including visual style exploration, fixed-aspect slide layouts and navigation; can work from existing PowerPoint material.
+- **Use:** Create original web-based product pitches, hackathon decks, explainers and presentations. Check slide readability, format requirements, content accuracy, reduced motion and overflow.
+- **Status:** Public skill and template inspected; no presentation generated or conversion tested.
+
+### 191 — Jakub Krehel Interface Skills
+- **Repository:** https://github.com/jakubkrehel/skills
+- **Category:** Agent skill collection for UI design engineering and quality review.
+- **Description:** Focused workflows for UI surfaces, motion, typography, color, accessibility, layout, interface copy, state testing and responsive auditing. Includes a comprehensive interface review skill.
+- **Use:** Select relevant subskills for feature development, redesign or audit and polish; improve real interaction states and evaluate accessibility, typography, spacing and motion rather than adding arbitrary decoration.
+- **Status:** Official repository and README reviewed; no skills installed or executed.
+
+### 192 — Scroll World
+- **Repository:** https://github.com/oso95/scroll-world
+- **Category:** Cinematic scroll-driven website agent skill.
+- **Description:** Guides an agent in assembling a continuous visual journey using connected generated camera clips and a scroll-scrubbing page engine.
+- **Use:** Build original cinematic product stories and landing-page scenes using authorized artwork and generated clips; verify seam continuity, mobile performance, loading fallback and reduced-motion behavior. Check provider requirements, rights and generation costs before use.
+- **Status:** Public repository and skill listing inspected; no generation, paid services or implementation tested.
+
+### 193 — Google Stitch Skills
+- **Repository:** https://github.com/google-labs-code/stitch-skills
+- **MCP setup:** https://stitch.withgoogle.com/docs/mcp/setup
+- **Category:** Google Stitch agent skills and design-to-frontend workflows.
+- **Description:** A collection of agent skills structured for use with the Stitch MCP service, with support for design generation and development workflows in compatible coding agents.
+- **Use:** Explore design directions, refine original interface concepts and integrate authorized design output with the project's existing components, tokens and functionality. Verify current MCP setup, permissions, provider terms and credential storage.
+- **Status:** Official repository inspected; no MCP setup, credential entry or generation performed.
+
+### Cross-references from the ten design skills (3)
+- UI UX Pro Max (044) — https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+- Taste Skill (040) — https://github.com/Leonxlnx/taste-skill
+- Hallmark (042) — https://github.com/Nutlope/hallmark
+
+**DoItWell selection guide:** Archify and Diagram Design for greenfield planning and technical documentation; Frontend Slides for launch and pitch deliverables; Jakub Krehel's collection for audit, redesign and feature polish; Scroll World and Stitch for original visual exploration and implementation; authorized website migration only for the cloner template. The source post's star ranking was not independently confirmed. The abbreviated URLs were resolved to matching repositories and are recorded without claiming the original post's exact links were independently inspected.
+
+**Current directory total:** 193 numbered resources and one unresolved earlier source link (https://t.co/DoLOPOKPtl). Seven new entries and three existing cross-references. Repositories and public documentation inspected on 2026-12-25; no new skills installed or executed.
