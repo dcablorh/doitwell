@@ -1,0 +1,1 @@
+Follow the repository's AGENTS.md. Before substantive user-facing work, read skills/doitwell/SKILL.md and selectively consult MASTER_SKILLS.md. Verify resources, adapt them to the target project's DESIGN.md, implement real functionality and test the result. Do not install the entire catalog.

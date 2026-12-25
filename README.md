@@ -7,7 +7,7 @@ DoItWell helps an agent discover relevant resources, evaluate their usefulness, 
 ## Start here
 
 - [Master resource catalog](MASTER_SKILLS.md) — 167 numbered resources in the initial release, including agent skills, inspiration, UI components, motion, icons, visual assets and testing tools.
-- [Design Resource Discovery skill](skills/design-resource-discovery/SKILL.md) — the agent's step-by-step research, selection, adaptation and verification process.
+- [DoItWell skill](skills/doitwell/SKILL.md) — the agent's step-by-step research, selection, adaptation and verification process.
 - [Agent instructions](AGENTS.md) — the rules to consult before substantive frontend changes.
 - [Project integration](docs/PROJECT_INTEGRATION.md) — instructions for bringing DoItWell into any codebase.
 
@@ -22,12 +22,12 @@ cd doitwell
 
 Ask your coding agent:
 
-> Use DoItWell's Design Resource Discovery skill and MASTER_SKILLS.md before implementing this feature. Select only relevant resources, verify their documentation and licenses, customize the result to our DESIGN.md, then implement and test it.
+> Use DoItWell's DoItWell skill and MASTER_SKILLS.md before implementing this feature. Select only relevant resources, verify their documentation and licenses, customize the result to our DESIGN.md, then implement and test it.
 
 For a standalone skill package, run:
 
 ```bash
-python3 scripts/install_skill.py --dest ./exported-skills/design-resource-discovery
+python3 scripts/install_skill.py --dest ./exported-skills/doitwell
 ```
 
 The destination must not already exist. Place the exported skill in your agent's supported skill location or give the agent the path explicitly. It contains the workflow and a snapshot of the catalog; refresh it when the canonical catalog changes.
@@ -70,7 +70,7 @@ doitwell/
 ├── .cursor/rules/doitwell.mdc
 ├── .github/copilot-instructions.md
 ├── docs/PROJECT_INTEGRATION.md
-├── skills/design-resource-discovery/SKILL.md
+├── skills/doitwell/SKILL.md
 └── scripts/
     ├── check_catalog.py
     └── install_skill.py
