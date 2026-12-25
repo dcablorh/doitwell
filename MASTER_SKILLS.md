@@ -119,6 +119,7 @@ All nine new repository pages were located and reviewed through public GitHub re
 
 ### 013 — Backgrounds Supply Freebies
 - **Link:** https://backgrounds.supply/freebies
+- **Main website:** https://backgrounds.supply/ — backgrounds, gradient/texture generators and other creative utilities.
 - **Category:** Free visual assets.
 - **Description:** Downloadable sample backgrounds and gradients from the larger collection.
 - **Use:** Presentations, website backgrounds and marketing graphics. Personal and commercial use permitted under provider terms; no standalone redistribution.
@@ -1491,6 +1492,7 @@ These are primarily static SVG icon families and resources, distinct from the an
 
 ### 149 — DesignBookmark
 - **Website:** https://designbookmark.com/
+- **Motion library:** https://designbookmark.com/motion — animated component previews, selected source code and agent prompts; some content is Pro.
 - **Category:** Design resource directory.
 - **Description:** Searchable directory of design, AI, development and creative tools, with motion references, skills, inspiration and MCP listings.
 - **Use:** Find a suitable tool by category and price; keep this master directory as a curated subset.
@@ -1761,4 +1763,68 @@ These are primarily static SVG icon families and resources, distinct from the an
 
 **Component selection guide:** Use existing shadcn, coss ui or Radix foundations as appropriate, Kibo for richer shadcn-compatible controls, Preline for Tailwind-first projects, and Tactile UI for purposeful hardware-inspired interactions. Bencho, Magic UI, React Bits and Aceternity can provide additional polish. Preserve project tokens and do not mix competing primitive systems needlessly.
 
-**Current directory total:** 179 numbered resources and one unresolved earlier source link (https://t.co/DoLOPOKPtl). Twelve new entries added and thirteen existing entries cross-referenced across the two lists. Godly's original domain, Kibo's bare domain and Radix's bare URL did not resolve directly; working official gallery or www alternatives were located. Public site/docs descriptions reviewed on 2026-12-25; no new tools installed, purchased or execution-tested.
+**Previous update:** 179 numbered resources and one unresolved earlier source link (https://t.co/DoLOPOKPtl). Twelve new entries added and thirteen existing entries cross-referenced across the two lists. Godly's original domain, Kibo's bare domain and Radix's bare URL did not resolve directly; working official gallery or www alternatives were located. Public site/docs descriptions reviewed on 2026-12-25; no new tools installed, purchased or execution-tested.
+
+
+## Creative visual effects and generative graphics
+
+### 180 — ASCII Magic
+- **Website:** https://www.ascii-magic.com/
+- **Category:** Browser image/video processing and generative visual effects.
+- **Description:** Converts supplied text, images or video into character-based art and creative treatments such as pixel art, halftone and glitch.
+- **Use:** Prepare original abstract hero visuals, retro graphics, poster artwork, product demo effects and social assets. Review data-handling and commercial export terms for the selected tool.
+- **Status:** Official site reviewed; no inputs processed or exports tested.
+
+### 181 — Antlii
+- **Website:** https://antlii.work/
+- **Category:** Experimental browser graphics and creative coding tools.
+- **Description:** Collection of generative tools, including FILTR for layered still and animated image effects and BOIDS for parameter-driven flocking motion.
+- **Use:** Create bespoke textures, motion backgrounds, abstract artwork and procedural graphics; use compatible exports or original implementations.
+- **Status:** Official project gallery reviewed; tools not executed.
+
+### 182 — Efecto
+- **Website:** https://efecto.app/
+- **Category:** Browser-based image effects and dithering.
+- **Description:** Creative effects tool for ASCII art, dithering and visual treatments, advertised for free.
+- **Use:** Explore halftone, character-art and textured imagery for branded graphics; check available export options and licensing.
+- **Status:** Official page title and minimal app shell retrieved; detailed controls not independently tested.
+
+### 183 — Color4Bg
+- **Website:** https://www.color4bg.com/
+- **Category:** Abstract background and motion-loop generation.
+- **Description:** Customizable generators for colorful animated backgrounds, gradients, fluid patterns and seamless loop videos.
+- **Use:** Create original page backgrounds, posters, presentation imagery and video backdrops; tune palettes to product tokens and verify output rights and file sizes.
+- **Status:** Official www site reviewed; no export tested.
+
+### 184 — Constraint Systems
+- **Website:** https://constraint.systems/
+- **Repository collection:** https://github.com/constraint-systems
+- **Category:** Experimental image, text and drawing interfaces.
+- **Description:** Collection of browser-based creative experiments with unusual constraints, such as pixel flows, grids, image distortions and CSS-defined brushes.
+- **Use:** Explore original generative mark-making, typography, digital textures and interaction concepts; inspect individual repository licenses before incorporating code.
+- **Status:** Official root returned minimal content; public project repository collection and individual tools corroborate description. No tools executed.
+
+### 185 — Repper
+- **Website:** https://repper.app/
+- **Category:** Seamless geometric pattern creation.
+- **Description:** Tool for deriving coordinated repeating patterns from original artwork and images.
+- **Use:** Design brand textures, print assets, packaging, illustration backgrounds and repeating web graphics. Check trial/subscription and commercial usage terms before export.
+- **Status:** Official site reviewed; no trial started or patterns exported.
+
+### 186 — NodeBox
+- **Website:** https://nodebox.net/
+- **Category:** Open-source node-based generative design and data visualization.
+- **Description:** Visual programming tool for connecting operations, adjusting parameters and producing procedural graphics, typography and data-driven artwork.
+- **Use:** Generate original visual systems, diagram assets, patterns and data-driven graphics for branding and product presentations. Verify desired export formats and platform requirements.
+- **Status:** Official site reviewed; software not downloaded or executed.
+
+### Cross-references from the visual tools list (5)
+- DesignBookmark (149) — https://designbookmark.com/motion — motion subpage added; offers component previews, selected code/prompts and Pro material.
+- Shotreel (162) — https://shotreel.app/
+- Neat Icons (159) — https://neaticons.com/
+- Slidshift (164) — https://slidshift.com/
+- Backgrounds Supply (011, 013) — https://backgrounds.supply/ — main homepage added to existing resource family.
+
+**Selection guide:** ASCII Magic and Efecto for character art and dither; Antlii and Constraint Systems for experimental graphics; Color4Bg for abstract animation loops; Repper for repeatable patterns; NodeBox for scalable generative artwork. Use original or authorized input media and check licenses/export constraints.
+
+**Current directory total:** 186 numbered resources and one unresolved earlier source link (https://t.co/DoLOPOKPtl). Seven new entries added, five existing resources cross-referenced; two existing entries enhanced with more specific URLs. Official public pages reviewed on 2026-12-25; Efecto and Constraint Systems had limited directly extractable content. No tools were installed, purchased or execution-tested.
