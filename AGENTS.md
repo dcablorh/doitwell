@@ -1,8 +1,8 @@
 # DoItWell agent instructions
 
-Read [skills/doitwell/SKILL.md](skills/doitwell/SKILL.md) before substantial user-facing design, redesign, UI polish or interaction tasks. Search [MASTER_SKILLS.md](MASTER_SKILLS.md) for relevant entries; do not load or install the entire catalog indiscriminately.
+Read [skills/doitwell/SKILL.md](skills/doitwell/SKILL.md) before substantial user-facing design, redesign, UI polish or interaction tasks. Choose the relevant mode and read its playbook: [greenfield](skills/doitwell/references/greenfield.md), [redesign](skills/doitwell/references/redesign.md), [feature development](skills/doitwell/references/feature-development.md), or [audit and polish](skills/doitwell/references/audit-polish.md). Search [MASTER_SKILLS.md](MASTER_SKILLS.md) for relevant entries; do not load or install the entire catalog indiscriminately.
 
-When working on another project using DoItWell:
+When working on another project using DoItWell (an audit-only or planning request is read-only):
 1. Read that project's instructions, design tokens, DESIGN.md, dependencies and relevant features first.
 2. Select only candidates that solve the identified design or implementation problem. Verify their official documentation, licensing, availability and stack fit.
 3. Adapt the transferable concepts and licensed components to the product's unique identity. Avoid copying proprietary interfaces.

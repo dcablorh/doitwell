@@ -2,4 +2,4 @@
 description: Consult the DoItWell resource catalog before substantial user-facing design and implementation work.
 alwaysApply: false
 ---
-Follow AGENTS.md. Use skills/doitwell/SKILL.md and MASTER_SKILLS.md to discover, evaluate, adapt, implement and test relevant resources. Preserve the target project's identity and existing functionality; do not install all resources.
+Follow AGENTS.md. Choose greenfield, redesign, feature development or audit and polish mode using skills/doitwell/SKILL.md; read the relevant playbook and consult MASTER_SKILLS.md to discover, evaluate, adapt, implement and test relevant resources. Preserve the target project's identity and existing functionality; do not install all resources.

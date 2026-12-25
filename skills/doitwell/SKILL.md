@@ -1,11 +1,24 @@
 ---
 name: doitwell
-description: Find, evaluate, customize, implement and test relevant design resources from the user's MASTER_SKILLS.md directory. Use before creating, redesigning, auditing or polishing websites, mobile apps, dashboards, landing pages, onboarding, UI components, navigation, design systems, motion, icons, charts, visual assets or product launch graphics; when asked to find inspiration, avoid generic AI design, improve UX, or choose UI libraries and agent skills. Consult the directory selectively and preserve the project's existing architecture and identity.
+description: "Run one of four product-design and frontend development workflows using the DoItWell master resource catalog: greenfield (new product from scratch), redesign (refresh an existing interface), feature development (add user-facing functionality), or audit and polish (evaluate, prioritize, and refine an existing implementation). Use for websites, mobile apps, dashboards, landing pages, onboarding, UI/UX, design systems, interaction, motion, assets, and reducing generic AI design. Discover, verify, adapt and implement relevant resources; test the actual experience and report limitations."
 ---
 
 # DoItWell
 
 Use the master resource directory as a research and selection tool, not as a list of mandatory dependencies. The goal is an original, usable, cohesive product with working functionality.
+
+## 0. Select and load the operating mode
+
+Choose the mode from the user's request and actual project state. Respect an explicit mode unless it conflicts with the task's scope; ask only about consequential ambiguity. Read the selected detailed workflow before implementation. Do not load every reference for a small change.
+
+| Mode | Trigger and scope | Detailed workflow |
+|---|---|---|
+| **Greenfield** | A new product, app, website or independently new frontend; establish requirements, art direction, architecture and working flows. | [Greenfield](references/greenfield.md) |
+| **Redesign** | Refresh existing visual direction or restructure an existing experience while preserving agreed behavior and data. | [Redesign](references/redesign.md) |
+| **Feature development** | Add or extend a user-facing feature within an existing product and design system. | [Feature development](references/feature-development.md) |
+| **Audit and polish** | Inspect, diagnose and prioritize problems; fix only when requested or clearly within scope. | [Audit and polish](references/audit-polish.md) |
+
+An existing project does not turn every task into a redesign. Use audit and polish for targeted refinement, redesign for a new visual direction, feature development for a new user capability, and greenfield for a new standalone product. For a mixed request, sequence only the necessary modes (e.g. audit before redesign, feature development followed by focused QA). If the user asks for a plan, proposal or read-only audit, do not edit code. Announce the selected mode briefly for substantial tasks, with inputs, scope, deliverables and verification approach. Apply the common checks below in every mode; document proportionally to project size.
 
 ## 1. Orient to the project
 
@@ -16,7 +29,7 @@ Use the master resource directory as a research and selection tool, not as a lis
 
 ## 2. Locate the latest accessible catalog
 
-Prefer the most recent accessible user-authorized MASTER_SKILLS.md. Check the project root, resources/, docs/ and applicable project instructions for a configured directory path or authorized central repository. If a Library connector is available, locate the user's exact MASTER_SKILLS.md by title and read its current contents as needed. Do not invent a central repository or assume external agents have access to the user's Library. When using the DoItWell repository, read its root `MASTER_SKILLS.md` (relative to this skill, `../../MASTER_SKILLS.md`). If using a standalone installed copy and no more recent source is accessible, use the bundled `references/MASTER_SKILLS.md`. The portable installer creates that reference from the root catalog. State when using a potentially stale snapshot. Ask for the latest file only if the missing freshness would materially affect the task.
+Prefer the most recent accessible user-authorized MASTER_SKILLS.md. Check the target project's root, resources/, docs/ and instructions for a configured catalog. The central DoItWell repository is https://github.com/dcablorh/doitwell; read its root MASTER_SKILLS.md through authorized access when available. When the skill is loaded directly from a DoItWell checkout, the catalog is at ../../MASTER_SKILLS.md relative to SKILL.md. If a Library connector is available, locate the user's exact MASTER_SKILLS.md by title and consult the current contents. Do not assume access to private repositories or the user's Library. Fall back to the bundled references/MASTER_SKILLS.md if no more recent source is accessible; the installed snapshot was refreshed with 186 entries on 2026-12-25 (Library revision 28), and portable exports may be newer. State when using a potentially stale snapshot, and ask for the latest file only if freshness materially affects the task.
 
 Search on demand; avoid dumping the entire directory into context. Use headings and matching entry blocks, e.g.:
 
@@ -73,8 +86,8 @@ Prefer the smallest reliable solution that meaningfully improves the result. If 
 - Use appropriate existing tools such as browser screenshots, Playwright, devtools or native simulator when available. Test performance-sensitive effects rather than assuming smoothness.
 - Critique the result against the product's purpose, not fidelity to the inspiration. Fix serious issues and recheck. Do not claim inaccessible tests passed.
 
-## 7. Report and retain reusable decisions
+## 7. Completion gates and reporting
 
-Briefly report what was consulted, why the chosen resources fit, what was customized, tests actually run, and any limitation or unverified item. Record nontrivial lasting design decisions and relevant licensing notices in existing project documentation where appropriate. If asked to add a new bookmark, update the canonical directory using the user's authorized workflow instead of silently changing the bundled snapshot.
+Use the selected mode’s acceptance criteria plus the common tests above. Report the mode, user-facing outcomes, chosen resources and rationale, what changed, tests actually run and results, remaining risks or blockers, and any decisions made without explicit guidance. Never label a mock, untested path or partial audit as production-ready. Record nontrivial lasting design decisions and relevant licensing notices in existing project documentation where appropriate. If asked to add a new bookmark, update the canonical directory using the user's authorized workflow instead of silently changing the bundled snapshot.
 
-For other coding agents, a project instruction can state: "Before substantial user-facing design or interaction changes, consult MASTER_SKILLS.md and use the DoItWell workflow to select, verify, adapt and test relevant resources. Preserve project design tokens and functionality; do not install everything." Add or update such project instructions only when requested.
+For other coding agents, a project instruction can state: "For substantial user-facing work, select DoItWell’s greenfield, redesign, feature development or audit and polish mode. Read its workflow and consult MASTER_SKILLS.md to select, verify, adapt and test relevant resources. Preserve project design tokens and functionality where applicable; do not install everything." Add or update such project instructions only when requested.
