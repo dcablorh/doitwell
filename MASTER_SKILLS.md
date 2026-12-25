@@ -1645,4 +1645,120 @@ These are primarily static SVG icon families and resources, distinct from the an
 - Kage (127) — https://kage.design/ — existing entry; official site rechecked.
 - Minimal Gallery (071) — https://minimal.gallery/websites/ — direct gallery link added to existing entry; direct retrieval encountered a verification page.
 
-**Current directory total:** 167 numbered resources and one unresolved earlier source link (https://t.co/DoLOPOKPtl). One new entry added; two existing resources cross-referenced without duplication. No tools installed, purchased or execution-tested.
+**Previous update:** 167 numbered resources and one unresolved earlier source link (https://t.co/DoLOPOKPtl). One new entry added; two existing resources cross-referenced without duplication. No tools installed, purchased or execution-tested.
+
+
+## Motion studio: animation research, production and runtime libraries
+
+### 168 — Eyecandy
+- **Website:** https://eyecannndy.com/
+- **Category:** Motion, film and visual-technique reference library.
+- **Description:** Categorized examples of cinematography, camera movement, editing, composition and animation techniques.
+- **Use:** Research transitions, framing, pacing and product-video concepts before creating original motion studies or storyboards.
+- **Status:** Official gallery inspected; reference media rights remain with their respective owners.
+
+### 169 — Godly
+- **Original bookmark:** https://godly.website/
+- **Working gallery:** https://godly.design/sites/
+- **Category:** Curated website and visual design inspiration.
+- **Description:** Gallery of notable websites and other design work, useful for studying layout, typography, art direction and motion.
+- **Use:** Build moodboards and select transferable website interaction principles for original landing pages.
+- **Status:** Original domain could not be retrieved directly. Current Godly Design gallery and corroborating results located; no redirect assumed.
+
+### 170 — Lenis
+- **Original bookmark:** https://lenis.darkroom.engineering/
+- **Current website:** https://lenis.dev/
+- **Category:** Web smooth-scroll JavaScript library.
+- **Description:** Smooths wheel, touch and trackpad scrolling and supports synchronization with scroll-linked visual effects.
+- **Use:** Create intentional scroll-driven storytelling and synchronized WebGL/DOM scenes; avoid interfering with keyboard navigation, native scrolling or reduced-motion settings. Use only if appropriate for the site.
+- **Status:** Original URL redirected to official Lenis website; installation not tested.
+
+### 171 — Cavalry
+- **Website:** https://cavalry.studio/
+- **Category:** Desktop 2D animation and procedural motion graphics.
+- **Description:** Real-time motion design software for macOS and Windows with scalable graphics systems, text animation, Lottie export and data-driven animation.
+- **Use:** Design original explainer sequences, motion branding and reusable product-video graphics; verify selected export compatibility.
+- **Status:** Official site reviewed; desktop software not downloaded or tested.
+
+### 172 — Unicorn Studio
+- **Website:** https://www.unicorn.studio/
+- **Category:** Visual WebGL shader and interaction design studio.
+- **Description:** Layer-based editor for combining custom shaders, text, images, motion and interactive web effects. Official site describes timelines, cursor/scroll interactions and agent/MCP support.
+- **Use:** Create original interactive hero backgrounds, glass, particle effects and branded motion; inspect embedding, pricing, licensing and performance before integration.
+- **Status:** Official site reviewed; no account created, MCP configured or export tested.
+
+### 173 — Rive
+- **Website:** https://rive.app/
+- **Category:** Interactive animation authoring and cross-platform runtime.
+- **Description:** Editor and runtime ecosystem for responsive animated graphics, state-driven interfaces, characters and interactive scenes.
+- **Use:** Build original onboarding characters, animated controls, feedback states and gestures for web or native applications. Check target SDK, file size and editor/export terms.
+- **Status:** Official site reviewed; no editor or runtime installed.
+
+### 174 — GSAP
+- **Website:** https://gsap.com/
+- **Documentation:** https://gsap.com/docs/
+- **Category:** JavaScript animation engine.
+- **Description:** Timeline-based tweening engine with scroll, SVG, text and UI animation tooling.
+- **Use:** Build complex coordinated page transitions, product storytelling, scroll-linked sequences and interactive web experiences. Verify package/plugin terms, cleanup, accessibility and performance.
+- **Status:** Official site reviewed; not installed or benchmarked.
+
+### Cross-references from the motion studio list (8)
+- 60fps (017) — https://60fps.design/
+- Motionin.design (049) — https://motionin.design/
+- Motion (031) — https://motion.dev/
+- Theatre.js (088) — https://theatrejs.com/
+- Spline (091) — https://spline.design/
+- Paper Shaders (094) — https://shaders.paper.design/
+- React Bits (057) — https://reactbits.dev/
+- Refs (124) — https://refs.video/
+
+**Motion selection guide:** Eyecandy and Godly for reference gathering; Lenis for smooth scrolling; GSAP and Motion for coded interaction; Cavalry for motion graphics production; Rive for responsive state-driven animations; Unicorn Studio, Spline and Paper Shaders for original graphics and shaders. Select compatible tools rather than stacking redundant animation engines.
+
+## UI component libraries: foundations, complex controls and tactile interfaces
+
+### 175 — coss ui
+- **Website:** https://coss.com/ui
+- **Category:** Accessible React component collection.
+- **Description:** Cal.com-associated component source built on Base UI and Tailwind CSS, including form controls, dialogs, command palettes and AI chat composers.
+- **Use:** Adopt and customize relevant components for scheduling, dashboards, forms and agent interfaces. Check compatibility with existing primitives and tokens.
+- **Status:** Official site reviewed; no package or source installed.
+
+### 176 — Kibo UI
+- **Website:** https://www.kibo-ui.com/
+- **Documentation:** https://www.kibo-ui.com/docs
+- **Category:** shadcn-compatible extensible React component registry.
+- **Description:** Open-source composable components for more involved tasks, including file dropzones, tables, QR codes and AI interface primitives.
+- **Use:** Extend an existing shadcn/React project with selected complex components; validate file handling, permissions, accessibility and real data wiring.
+- **Status:** Official www site and docs located; bare domain retrieval failed. No code installed.
+
+### 177 — Radix Primitives
+- **Website:** https://www.radix-ui.com/primitives
+- **Category:** Headless React UI primitives.
+- **Description:** Unstyled open-source building blocks designed around interaction behavior and accessibility, including dialogs, dropdown menus, popovers, sliders and tabs.
+- **Use:** Build branded component systems with the project's own appearance, especially when accessible focus, keyboard and selection behavior are important. Test the resulting app's accessibility.
+- **Status:** Official www site and documentation reviewed; no runtime tested.
+
+### 178 — Preline UI
+- **Website:** https://preline.co/
+- **Category:** Tailwind CSS UI components, blocks and plugins.
+- **Description:** Framework-flexible HTML/JavaScript/TypeScript components with free and premium blocks, templates, plugins and agent integration options.
+- **Use:** Assemble responsive pages and standard UI sections in Tailwind projects, including projects that do not use React; verify interactive plugin integration and applicable asset terms.
+- **Status:** Official site reviewed; no packages, MCP or templates installed.
+
+### 179 — Tactile UI
+- **Website:** https://tactileui.dev/
+- **Category:** Hardware-inspired interactive component kit.
+- **Description:** Controls, buttons, inputs, dials, meters, switches and page sections with physical-object-inspired styling and quieter alternatives.
+- **Use:** Add purposeful tactile feedback to dashboards, creative tools, financial UI and settings without compromising legibility or interaction clarity. Check paid access, component rights and device compatibility; MCP access is advertised.
+- **Status:** Official site reviewed; no purchase, account or MCP connection.
+
+### Cross-references from the UI library list (5)
+- shadcn/ui (069) — https://ui.shadcn.com/
+- Bencho (119) — https://bencho.dev/
+- Magic UI (141) — https://magicui.design/
+- React Bits (057) — https://reactbits.dev/
+- Aceternity UI (076) — https://ui.aceternity.com/
+
+**Component selection guide:** Use existing shadcn, coss ui or Radix foundations as appropriate, Kibo for richer shadcn-compatible controls, Preline for Tailwind-first projects, and Tactile UI for purposeful hardware-inspired interactions. Bencho, Magic UI, React Bits and Aceternity can provide additional polish. Preserve project tokens and do not mix competing primitive systems needlessly.
+
+**Current directory total:** 179 numbered resources and one unresolved earlier source link (https://t.co/DoLOPOKPtl). Twelve new entries added and thirteen existing entries cross-referenced across the two lists. Godly's original domain, Kibo's bare domain and Radix's bare URL did not resolve directly; working official gallery or www alternatives were located. Public site/docs descriptions reviewed on 2026-12-25; no new tools installed, purchased or execution-tested.
