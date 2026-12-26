@@ -25,7 +25,7 @@ Choose the coding agent(s) you use when prompted, such as Codex, Claude Code or 
 npx skills add dcablorh/doitwell --skill doitwell -g
 ```
 
-**No manual Git clone or Python setup is required.** The skills CLI fetches the skill and installs its instructions, four playbooks and bundled catalog snapshot; it may use a temporary Git checkout internally. It does not install the resources listed in the catalog.
+**No manual Git clone or Python setup is required.** The skills CLI fetches the skill and installs its instructions, four mode playbooks, design execution playbook and bundled catalog snapshot; it may use a temporary Git checkout internally. It does not install the resources listed in the catalog.
 
 This repository is private. Your Git credentials, authenticated GitHub CLI (`gh auth login`) or SSH key must belong to an account with repository access. If HTTPS authentication fails, try:
 
@@ -60,6 +60,19 @@ If update discovery cannot access the private repository, rerun the original ins
 DoItWell reuses existing dependencies first, reads official documentation and inspiration remotely, then installs only what a task actually needs. It prefers skill installers, component registries, package managers, MCP connections and individual source files over cloning external repositories. Full clones are a last resort, not a setup step.
 
 For contributors maintaining the catalog or users needing a manual offline export, a checkout and `python3 scripts/install_skill.py --dest ./exported-skills/doitwell` remain optional. See [project integration](docs/PROJECT_INTEGRATION.md).
+
+## What happens when you say “redesign this”?
+
+For substantial design work, the agent must follow the [research-to-design execution playbook](skills/doitwell/references/design-execution.md):
+
+1. Discover the product, users, features, existing screens, technical constraints and DESIGN.md.
+2. Open the browser if available and research competitors or relevant analogues.
+3. Visually inspect design inspiration by surface: headers, hero, sections, navigation, footer, components, typography, icons, imagery and motion.
+4. Produce a product-specific, page-by-page direction including copy, assets, motion and component states before UI implementation.
+5. Implement every in-scope page with shared foundations and real functionality.
+6. Open the rendered app, compare, interact, critique, fix and retest. Report sources, route coverage and actual verification limits.
+
+The skill directs agents to use available browser and research tools; it cannot grant tools or permissions the host has not provided. If an agent does not automatically discover installed skills from a plain request, name `$doitwell` or add the persistent project instruction in [project integration](docs/PROJECT_INTEGRATION.md). Do not bypass security audits or install all tools.
 
 ## Four operating modes
 
@@ -126,6 +139,7 @@ doitwell/
 │       ├── redesign.md
 │       ├── feature-development.md
 │       ├── audit-polish.md
+│       ├── design-execution.md
 │       └── MASTER_SKILLS.md  # generated installation snapshot
 └── scripts/
     ├── check_catalog.py
