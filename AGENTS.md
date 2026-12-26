@@ -2,6 +2,8 @@
 
 Read [skills/doitwell/SKILL.md](skills/doitwell/SKILL.md) before substantial user-facing design, redesign, UI polish or interaction tasks. Choose the relevant mode and read its playbook: [greenfield](skills/doitwell/references/greenfield.md), [redesign](skills/doitwell/references/redesign.md), [feature development](skills/doitwell/references/feature-development.md), or [audit and polish](skills/doitwell/references/audit-polish.md). Search [MASTER_SKILLS.md](MASTER_SKILLS.md) for relevant entries; do not load or install the entire catalog indiscriminately. No manual clone is required to use DoItWell: install via the skills CLI and prefer targeted, on-demand resource access (see the skill's section 4a).
 
+For substantial greenfield/redesign and substantial new screens, read [design execution](skills/doitwell/references/design-execution.md) and enforce its evidence gates. Use the actual browser/visual tools when available; competitor and design reference research, a page-by-page copy/asset/motion plan, and rendered QA are required for full design tasks. A DESIGN.md is a direction, not an excuse to skip research. Record genuine limitations and do not fabricate evidence.
+
 When working on another project using DoItWell (an audit-only or planning request is read-only):
 1. Read that project's instructions, design tokens, DESIGN.md, dependencies and relevant features first.
 2. Select only candidates that solve the identified design or implementation problem. Verify their official documentation, licensing, availability and stack fit.
