@@ -21,7 +21,10 @@ use the installed DoItWell skill even if I do not name it explicitly.
 Choose the appropriate mode and read its playbook and design-execution.md.
 Before major UI edits, inspect the product, research competitors and visually browse
 relevant references when tools permit; plan each in-scope route, copy, asset,
-component and motion. Record evidence and genuine limitations. Search the latest authorized
+component and motion. If DESIGN.md is absent, synthesize and create an original
+canonical system before implementation; implement shared tokens, variants and
+all applicable loading, error, empty, modal and notification states. If present,
+respect it and extend within scope. Record evidence and genuine limitations. Search the latest authorized
 MASTER_SKILLS.md or the bundled snapshot. Reuse existing resources; access and
 install only what is required using official docs, skill installers, registries,
 package managers, MCP or targeted file retrieval. Clone only as a last resort.
