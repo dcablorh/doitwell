@@ -76,6 +76,10 @@ For substantial design work, the agent must follow the [research-to-design execu
 
 The skill directs agents to use available browser and research tools; it cannot grant tools or permissions the host has not provided. If an agent does not automatically discover installed skills from a plain request, name `$doitwell` or add the persistent project instruction in [project integration](docs/PROJECT_INTEGRATION.md). Do not bypass security audits or install all tools.
 
+### Give DoItWell design references
+
+You can simply say: "Redesign this product using the hierarchy and typography of website A, the navigation of website B, and the motion style of website C." Provide URLs, screenshots, recordings, design files or DESIGN.md documents. DoItWell inspects each accessible reference, records a source-to-surface mapping, reconciles the design principles into one original product-specific design system, builds the in-scope pages and verifies their visual and functional quality. It does not blindly clone or collage unrelated interfaces.
+
 ## Four operating modes
 
 DoItWell chooses the workflow based on the task and repository state. You can specify a mode explicitly or let the agent select it.

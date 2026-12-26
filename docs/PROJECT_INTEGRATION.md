@@ -47,6 +47,8 @@ Use an agent-supported directory that does not exist yet. The export contains al
 
 ## Example prompts
 
+- Redesign my product using these three references: use the first for visual hierarchy and typography, the second for navigation and component interactions, and the third for motion. Inspect each reference, map its contribution, synthesize one original design system and implement all in-scope pages and states.
+
 - Create a new Ghanaian savings product with DoItWell in greenfield mode. Define the core journeys and build/test the real requested functionality.
 
 - Improve Sencheq's transaction dashboard using DoItWell. Keep its brand, existing backend and transaction flows. Verify tables, filters, and loading/error states.
