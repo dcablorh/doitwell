@@ -1,5 +1,8 @@
 # Audit and polish — find defects, prioritize, refine and verify
 
+
+**Shared execution gate:** Use the baseline and browser-led QA portions of [Design execution](design-execution.md). Inspect actual rendered screens and interactions before reporting conclusions when tools permit; use targeted research only where relevant. Audit-only remains read-only.
+
 ## Objective and boundaries
 Evaluate an existing product against concrete user needs and quality criteria. An audit-only request is read-only: inspect and report without code edits. A polish/fix request includes targeted remediations within scope. A request to substantially change concept or visual identity belongs to redesign mode. Do not run risky tests against live services or make unrelated changes.
 
