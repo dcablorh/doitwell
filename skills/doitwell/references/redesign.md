@@ -1,5 +1,8 @@
 # Redesign — improve an existing product or screen family
 
+
+**Required shared execution gate:** Read [Design execution](design-execution.md) now. Complete its product/market research, visual browser exploration, page-by-page plan, copy/asset/motion direction and evidence gates A–C before substantive UI changes. Use its route checklist during implementation and browser-led QA loop before completion. A supplied DESIGN.md guides the direction but does not replace research.
+
 ## Objective and boundaries
 Improve visual identity, clarity, usability and consistency without losing working functionality. Use when requested to redesign, refresh or transform an existing product. Scope changes to identified screens or journeys unless the user explicitly requests broader rework. Do not treat redesign as permission to rewrite backend architecture, remove features, migrate data, or deploy.
 
