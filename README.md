@@ -76,6 +76,10 @@ For substantial design work, the agent must follow the [research-to-design execu
 
 Browser use is conditional, not mandatory for every task: open real references or the running app when live visual or interaction evidence is needed; otherwise use suitable existing evidence or tests. Diagnose failures, fix and retest using the appropriate tools. The skill cannot grant tools or permissions the host has not provided; if access fails, try authorized alternatives and disclose what could not be visually verified. If an agent does not automatically discover installed skills from a plain request, name `$doitwell` or add the persistent project instruction in [project integration](docs/PROJECT_INTEGRATION.md). Do not bypass security audits or install all tools.
 
+### Complete landing pages
+
+For landing-page builds and full redesigns, DoItWell plans the whole visitor journey and accounts for all needed sections: navigation, hero, product showcase, value/features, how it works, relevant audiences, authentic proof, pricing or FAQ when appropriate, final CTA and footer. It builds and verifies every included section and avoids fabricated claims, irrelevant filler and hero-only delivery. The section inventory adapts to the product rather than imposing one generic template.
+
 ### Give DoItWell design references
 
 You can simply say: "Redesign this product using the hierarchy and typography of website A, the navigation of website B, and the motion style of website C." Provide URLs, screenshots, recordings, design files or DESIGN.md documents. DoItWell inspects each accessible reference, records a source-to-surface mapping, reconciles the design principles into one original product-specific design system, builds the in-scope pages and verifies their visual and functional quality. It does not blindly clone or collage unrelated interfaces.
