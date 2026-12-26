@@ -67,11 +67,12 @@ For substantial design work, the agent must follow the [research-to-design execu
 
 1. Discover the product, users, features, existing screens, technical constraints and DESIGN.md.
 2. Open the browser if available and research competitors or relevant analogues.
-3. Visually inspect design inspiration by surface: headers, hero, sections, navigation, footer, components, typography, icons, imagery and motion.
-4. If the project has no DESIGN.md, research and synthesize an original project-specific design system, create the canonical file, and map it to actual code tokens and components. If it has one, use or extend that authority within scope.
-5. Produce a product-specific, page-by-page direction including copy, assets, responsive layouts, motion and component states (buttons, dialogs/popups, notifications, loading, errors, empty states and feedback) before UI implementation.
-6. Implement every in-scope page with shared foundations and real functionality.
-7. Open the rendered app, compare, interact, critique, fix and retest. Report sources, route coverage and actual verification limits.
+3. Audit the brand: product name, positioning, logo/wordmark, color, typography and identity; propose researched improvements, create original missing assets when in scope, and preserve established branding until consequential changes are approved.
+4. Visually inspect design inspiration by surface: headers, hero, sections, navigation, footer, components, typography, icons, imagery and motion.
+5. If the project has no DESIGN.md, research and synthesize an original project-specific design system, create the canonical file, and map it to actual code tokens and components. If it has one, use or extend that authority within scope.
+6. Produce a product-specific, page-by-page direction including copy, assets, responsive layouts, motion and component states (buttons, dialogs/popups, notifications, loading, errors, empty states and feedback) before UI implementation.
+7. Implement every in-scope page with shared foundations and real functionality.
+8. Open the rendered app, compare, interact, critique, fix and retest. Report sources, route coverage and actual verification limits.
 
 The skill directs agents to use available browser and research tools; it cannot grant tools or permissions the host has not provided. If an agent does not automatically discover installed skills from a plain request, name `$doitwell` or add the persistent project instruction in [project integration](docs/PROJECT_INTEGRATION.md). Do not bypass security audits or install all tools.
 
