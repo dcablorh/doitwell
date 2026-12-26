@@ -10,19 +10,23 @@ npx skills add dcablorh/doitwell --skill doitwell
 
 For a user-wide installation instead, add `-g`. Select your agent(s) in the CLI. The private repository requires an authorized GitHub account with Git or GitHub CLI authentication (or SSH). See the [README](../README.md) for troubleshooting and update commands. No manual clone or Python setup is needed.
 
-The installed skill includes all four mode playbooks and a catalog snapshot. To refresh it, run `npx skills update doitwell -p` for a project install or `npx skills update doitwell -g` for a global install.
+The installed skill includes all four mode playbooks, the design execution playbook and a catalog snapshot. To refresh it, run `npx skills update doitwell -p` for a project install or `npx skills update doitwell -g` for a global install.
 
 Ask the agent to use DoItWell, or merge the following into an existing project instruction file if you want persistent guidance:
 
 ```markdown
 ## Design resource discovery
-For substantial user-facing work, use the installed DoItWell skill.
-Choose the appropriate mode and read its playbook. Search the latest authorized
+For any substantial new design, redesign, UI refresh, or DESIGN.md implementation,
+use the installed DoItWell skill even if I do not name it explicitly.
+Choose the appropriate mode and read its playbook and design-execution.md.
+Before major UI edits, inspect the product, research competitors and visually browse
+relevant references when tools permit; plan each in-scope route, copy, asset,
+component and motion. Record evidence and genuine limitations. Search the latest authorized
 MASTER_SKILLS.md or the bundled snapshot. Reuse existing resources; access and
 install only what is required using official docs, skill installers, registries,
 package managers, MCP or targeted file retrieval. Clone only as a last resort.
-Adapt resources to the product's DESIGN.md, implement real functionality, test,
-and report limitations. Audit-only and planning requests remain read-only.
+Adapt resources to the product's DESIGN.md, implement all in-scope routes with real
+functionality, open the rendered app, critique, fix, retest and report limitations. Audit-only and planning requests remain read-only.
 ```
 
 ## Optional — manual offline export
@@ -33,7 +37,7 @@ Contributors with an authorized checkout can export a portable copy:
 python3 scripts/install_skill.py --dest /path/to/agent/skills/doitwell
 ```
 
-Use an agent-supported directory that does not exist yet. The export contains all four playbooks and the canonical catalog at export time. For manual updates, export to a new path before replacing an existing copy. The root catalog on GitHub remains canonical.
+Use an agent-supported directory that does not exist yet. The export contains all four mode playbooks, the shared design execution playbook and the canonical catalog at export time. For manual updates, export to a new path before replacing an existing copy. The root catalog on GitHub remains canonical.
 
 ## Example prompts
 
