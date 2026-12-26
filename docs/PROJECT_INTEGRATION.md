@@ -1,36 +1,39 @@
 # Use DoItWell in a new or existing project
 
-## Option 1 — Keep a central catalog
+## Recommended — install the skill directly
 
-Clone DoItWell into a location accessible to your coding agent. Add the following to your project's existing agent instruction file (merge it rather than overwriting existing rules):
+In the project directory, run:
+
+```bash
+npx skills add dcablorh/doitwell --skill doitwell
+```
+
+For a user-wide installation instead, add `-g`. Select your agent(s) in the CLI. The private repository requires an authorized GitHub account with Git or GitHub CLI authentication (or SSH). See the [README](../README.md) for troubleshooting and update commands. No manual clone or Python setup is needed.
+
+The installed skill includes all four mode playbooks and a catalog snapshot. To refresh it, run `npx skills update doitwell -p` for a project install or `npx skills update doitwell -g` for a global install.
+
+Ask the agent to use DoItWell, or merge the following into an existing project instruction file if you want persistent guidance:
 
 ```markdown
 ## Design resource discovery
-Before substantial UI design, implementation, redesign or interaction polish,
-consult the DoItWell repository at https://github.com/dcablorh/doitwell.
-Choose greenfield, redesign, feature development or audit and polish mode.
-Read the corresponding playbook from skills/doitwell/SKILL.md and selectively search
-MASTER_SKILLS.md. Use only relevant, verified resources; customize to this
-project's DESIGN.md and existing stack. Implement real functionality,
-review the rendered result, test it, and report limitations.
-If the private repository is inaccessible, use an authorized local copy.
+For substantial user-facing work, use the installed DoItWell skill.
+Choose the appropriate mode and read its playbook. Search the latest authorized
+MASTER_SKILLS.md or the bundled snapshot. Reuse existing resources; access and
+install only what is required using official docs, skill installers, registries,
+package managers, MCP or targeted file retrieval. Clone only as a last resort.
+Adapt resources to the product's DESIGN.md, implement real functionality, test,
+and report limitations. Audit-only and planning requests remain read-only.
 ```
 
-Provide an absolute or project-relative checkout path if the agent does not have GitHub access. Refresh the checkout with normal Git operations when you want the latest catalog. No automatic updates or credentials are configured by DoItWell.
+## Optional — manual offline export
 
-## Option 2 — Local reference
-
-Copy MASTER_SKILLS.md to your project's resources/ directory and place the complete skill (SKILL.md plus its four referenced playbooks) in a project-local skills directory. In your existing AGENTS.md (or your agent's equivalent), point to those paths explicitly and add the policy above. Keep DESIGN.md specific to the product. Update the copied catalog when the central one changes.
-
-## Option 3 — Portable skill
-
-From the DoItWell checkout:
+Contributors with an authorized checkout can export a portable copy:
 
 ```bash
 python3 scripts/install_skill.py --dest /path/to/agent/skills/doitwell
 ```
 
-Use a destination supported by your particular agent. The script creates a new folder without overwriting an existing skill. If you are replacing a previous export, retain a backup and export to a new path first. The portable version includes all four mode playbooks and carries its own catalog snapshot. The repository's root catalog remains the canonical source.
+Use an agent-supported directory that does not exist yet. The export contains all four playbooks and the canonical catalog at export time. For manual updates, export to a new path before replacing an existing copy. The root catalog on GitHub remains canonical.
 
 ## Example prompts
 

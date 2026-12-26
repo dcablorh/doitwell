@@ -6,31 +6,60 @@ DoItWell helps an agent discover relevant resources, evaluate their usefulness, 
 
 ## Start here
 
-- [Master resource catalog](MASTER_SKILLS.md) — 186 numbered resources as of 2026-12-25, including agent skills, inspiration, UI components, motion, icons, visual assets and testing tools.
+- [Master resource catalog](MASTER_SKILLS.md) — 193 numbered resources as of 2026-12-25, including agent skills, inspiration, UI components, motion, icons, visual assets and testing tools.
 - [DoItWell skill](skills/doitwell/SKILL.md) — the agent's step-by-step research, selection, adaptation and verification process.
 - [Agent instructions](AGENTS.md) — the rules to consult before substantive frontend changes.
 - [Project integration](docs/PROJECT_INTEGRATION.md) — instructions for bringing DoItWell into any codebase.
 
-## Quick start
+## Install in one command
 
-Clone this private repository using an authorized GitHub account:
-
-```bash
-git clone https://github.com/dcablorh/doitwell.git
-cd doitwell
-```
-
-Ask your coding agent:
-
-> Use DoItWell and MASTER_SKILLS.md before implementing this feature. Choose the appropriate operating mode. Select only relevant resources, verify their documentation and licenses, customize the result to our DESIGN.md, then implement and test it.
-
-For a standalone skill package, run:
+From your project's terminal (Node.js and npm/npx required):
 
 ```bash
-python3 scripts/install_skill.py --dest ./exported-skills/doitwell
+npx skills add dcablorh/doitwell --skill doitwell
 ```
 
-The destination must not already exist. Place the exported skill in your agent's supported skill location or give the agent the path explicitly. It contains the four mode playbooks, shared workflow and a snapshot of the catalog; refresh it when the canonical catalog changes.
+Choose the coding agent(s) you use when prompted, such as Codex, Claude Code or Cursor. To install once for all your projects on this machine:
+
+```bash
+npx skills add dcablorh/doitwell --skill doitwell -g
+```
+
+**No manual Git clone or Python setup is required.** The skills CLI fetches the skill and installs its instructions, four playbooks and bundled catalog snapshot; it may use a temporary Git checkout internally. It does not install the resources listed in the catalog.
+
+This repository is private. Your Git credentials, authenticated GitHub CLI (`gh auth login`) or SSH key must belong to an account with repository access. If HTTPS authentication fails, try:
+
+```bash
+npx skills add git@github.com:dcablorh/doitwell.git --skill doitwell
+```
+
+See the [skills CLI documentation](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) for authentication and agent selection.
+
+### Use it
+
+Open your coding agent in the project and say:
+
+> Use DoItWell to build this feature. Choose the appropriate mode, select only relevant resources, adapt them to our brand and existing stack, then implement and test the result.
+
+The agent can also be asked to use `$doitwell` if its interface supports named skill invocation.
+
+### Update it
+
+```bash
+# Update the project installation
+npx skills update doitwell -p
+
+# Or update the global installation
+npx skills update doitwell -g
+```
+
+If update discovery cannot access the private repository, rerun the original install command with the same scope and authenticated account. Changes committed to GitHub are available on the next successful update; the installed snapshot does not update itself automatically. When authorized remote access exists, DoItWell can consult the latest catalog directly.
+
+### Lightweight resource access
+
+DoItWell reuses existing dependencies first, reads official documentation and inspiration remotely, then installs only what a task actually needs. It prefers skill installers, component registries, package managers, MCP connections and individual source files over cloning external repositories. Full clones are a last resort, not a setup step.
+
+For contributors maintaining the catalog or users needing a manual offline export, a checkout and `python3 scripts/install_skill.py --dest ./exported-skills/doitwell` remain optional. See [project integration](docs/PROJECT_INTEGRATION.md).
 
 ## Four operating modes
 
@@ -96,7 +125,8 @@ doitwell/
 │       ├── greenfield.md
 │       ├── redesign.md
 │       ├── feature-development.md
-│       └── audit-polish.md
+│       ├── audit-polish.md
+│       └── MASTER_SKILLS.md  # generated installation snapshot
 └── scripts/
     ├── check_catalog.py
     └── install_skill.py
@@ -107,7 +137,8 @@ doitwell/
 Add new links following [CONTRIBUTING.md](CONTRIBUTING.md). Validate the catalog locally:
 
 ```bash
-python3 scripts/check_catalog.py
+python3 scripts/check_catalog.py --sync  # after editing the canonical catalog
+python3 scripts/check_catalog.py         # validate catalog and installed snapshot
 ```
 
-The checker verifies sequential IDs and duplicate entry names; it does not certify live links or third-party licenses. The initial directory includes provisional matches, an inactive bookmark and one unresolved link. No third-party tools are installed by this repository. The catalog is a set of references; linked projects and assets retain their respective licenses. Check the applicable terms before using code or assets, and ask the repository owner before redistribution.
+The checker verifies sequential IDs and duplicate entry names; it does not certify live links or third-party licenses. The initial directory includes provisional matches, an inactive bookmark and one unresolved link. Installing DoItWell installs only the skill files. No catalog dependencies are installed automatically. The catalog is a set of references; linked projects and assets retain their respective licenses. Check the applicable terms before using code or assets, and ask the repository owner before redistribution.

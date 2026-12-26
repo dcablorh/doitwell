@@ -29,7 +29,7 @@ An existing project does not turn every task into a redesign. Use audit and poli
 
 ## 2. Locate the latest accessible catalog
 
-Prefer the most recent accessible user-authorized MASTER_SKILLS.md. Check the target project's root, resources/, docs/ and instructions for a configured catalog. The central DoItWell repository is https://github.com/dcablorh/doitwell; read its root MASTER_SKILLS.md through authorized access when available. When the skill is loaded directly from a DoItWell checkout, the catalog is at ../../MASTER_SKILLS.md relative to SKILL.md. If a Library connector is available, locate the user's exact MASTER_SKILLS.md by title and consult the current contents. Do not assume access to private repositories or the user's Library. Fall back to the bundled references/MASTER_SKILLS.md if no more recent source is accessible; the installed snapshot was refreshed with 186 entries on 2026-12-25 (Library revision 28), and portable exports may be newer. State when using a potentially stale snapshot, and ask for the latest file only if freshness materially affects the task.
+Prefer the latest accessible, user-authorized MASTER_SKILLS.md. Check the project's configured catalog, then the canonical GitHub repository at https://github.com/dcablorh/doitwell (private). Read its root MASTER_SKILLS.md using an authorized GitHub connector or, if GitHub CLI is available and authenticated, `gh api -H 'Accept: application/vnd.github.raw+json' repos/dcablorh/doitwell/contents/MASTER_SKILLS.md`. Do not clone the repository just to read this file. Never expose or ask the user to paste credentials. A source checkout also has the canonical catalog at ../../MASTER_SKILLS.md relative to SKILL.md. If a Library connector is available, consult the user's current MASTER_SKILLS.md when authorized. Compare available revision dates/content and prefer the newest valid catalog. If remote access is unavailable, use the installer-bundled references/MASTER_SKILLS.md snapshot; it ships with the skill, even when installed via npx. State when using a potentially stale snapshot, and ask for a newer file only if freshness materially affects the task.
 
 Search on demand; avoid dumping the entire directory into context. Use headings and matching entry blocks, e.g.:
 
@@ -70,6 +70,23 @@ For each serious candidate, inspect the authoritative website, repository or doc
 - Whether the candidate is an instruction skill, reference gallery, component library, visual asset, or tool/MCP; distinguish research from installation.
 
 Prefer the smallest reliable solution that meaningfully improves the result. If a link is parked, unavailable, unresolved or incompatible, skip it and select a viable alternative. Do not claim verification or successful integration without evidence. Seek approval only when necessary for paid access, sensitive permissions, or consequential changes beyond the requested scope.
+
+## 4a. Access resources on demand — applies to all four modes
+
+Do not clone the master repository or third-party repositories as a routine setup step. Do not install the entire catalog. Choose the least invasive verified method for each resource:
+
+| Resource | Preferred access |
+|---|---|
+| Already installed or native capability | Reuse it before adding dependencies |
+| Documentation, inspiration, design galleries | Read official pages remotely |
+| Agent skill | Use its verified skill installer (for example, `npx skills add owner/repo --skill skill-name`) targeting the required agent and project scope |
+| Registry component | Use the official component registry CLI for only the selected component |
+| Runtime library or framework | Use the project's existing package manager, adding only necessary compatible packages |
+| Tool or design platform | Use an authorized existing connector or verified MCP installation, when needed |
+| Individual code or asset | Retrieve only the required licensed source files via repository or official download |
+| Repository with no viable narrower method | Clone only when necessary for the task; explain why and keep any temporary checkout outside the product when possible |
+
+Examples are command patterns, not blanket permissions or verified commands for every catalog entry. Check official install docs and package identity first, inspect third-party skills and scripts before use, preserve lockfiles, and avoid global installs unless requested. Do not bypass access controls or security checks. Ask before consequential installation changes, paid access or sensitive permissions; never install tools simply because a catalog entry lists them.
 
 ## 5. Adapt and implement
 

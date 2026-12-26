@@ -7,6 +7,6 @@
 5. Label incomplete or inaccessible links, historical/inactive resources and unverified claims honestly. Do not guess missing links.
 6. Check official resources where possible. Do not install, purchase, or execute tools merely to bookmark them.
 7. Update the current directory total and run `python3 scripts/check_catalog.py`. Review the diff before saving.
-8. Refresh any exported skill snapshots when needed. Do not add multiple copies of the full master catalog to this repository.
+8. Run `python3 scripts/check_catalog.py --sync` after changing the root catalog and commit the generated `skills/doitwell/references/MASTER_SKILLS.md` snapshot alongside it. Never edit that generated file separately. This one mirror is required for self-contained skills CLI installation; do not create additional catalog copies. Run the checker without flags before committing.
 
 Prefer original summaries. Respect third-party licenses, privacy, and attribution.
