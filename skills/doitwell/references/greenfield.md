@@ -3,6 +3,8 @@
 
 **Required shared execution gate:** Read [Design execution](design-execution.md) now. Complete its product/market research, visual browser exploration, page-by-page plan, copy/asset/motion direction and evidence gates A–C before substantive UI changes. Use its route checklist during implementation and browser-led QA loop before completion. A supplied DESIGN.md guides the direction but does not replace research.
 
+If DESIGN.md is absent, create the original project-specific canonical file and implement its tokens/components as mandated by design-execution.md section 5a. Complete the applicable component/state checklist before delivery.
+
 ## Objective and boundaries
 Turn a product brief into an original, coherent, working experience. Use this mode for a new product, app, site or independently new frontend. Respect the requested scope: a landing page does not require inventing an entire backend; a functional app needs real data/state and relevant service integration. Design a prototype only when requested or when a dependency is unavailable, and label prototype/stub behavior.
 
