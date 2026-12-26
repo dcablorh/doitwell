@@ -19,12 +19,15 @@ Ask the agent to use DoItWell, or merge the following into an existing project i
 For any substantial new design, redesign, UI refresh, or DESIGN.md implementation,
 use the installed DoItWell skill even if I do not name it explicitly.
 Choose the appropriate mode and read its playbook and design-execution.md.
-Before major UI edits, inspect the product, research competitors and visually browse
+Before major UI edits, inspect the product, research competitors, audit product
+naming and brand identity (name, logo, palette, typography, voice), and visually browse
 relevant references when tools permit; plan each in-scope route, copy, asset,
 component and motion. If DESIGN.md is absent, synthesize and create an original
 canonical system before implementation; implement shared tokens, variants and
 all applicable loading, error, empty, modal and notification states. If present,
-respect it and extend within scope. Record evidence and genuine limitations. Search the latest authorized
+respect it and extend within scope. Propose weak-brand improvements and create
+original missing identity assets when in scope; get approval for consequential
+renaming or established brand replacement. Record evidence and genuine limitations. Search the latest authorized
 MASTER_SKILLS.md or the bundled snapshot. Reuse existing resources; access and
 install only what is required using official docs, skill installers, registries,
 package managers, MCP or targeted file retrieval. Clone only as a last resort.

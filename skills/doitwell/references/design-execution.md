@@ -28,6 +28,27 @@ Record each URL, date, what was actually observed, what might transfer, and what
 
 **Evidence gate B:** a concise competitor comparison connected to the product's actual goals, and at least two defensible differentiation decisions. If web access is blocked, record the attempted tools and mark conclusions provisional.
 
+## 3a. Brand strategy and visual identity audit
+
+For substantial new products and redesigns, act as a brand strategist and identity designer as well as a product designer. Evaluate the product name, positioning, tagline, tone, color palette, logo/wordmark, typography, iconography, imagery and brand consistency against the product truth sheet, target audience, market and observed competitors. Do not assume the current name or brand is effective merely because it exists; equally, do not replace a strong established brand just for novelty.
+
+### Naming and positioning
+- Assess clarity, memorability, distinctiveness, pronunciation, spelling, meaning in relevant languages/cultures, audience fit, extensibility, searchability and possible confusion with competitors.
+- For a genuinely weak, missing or conflicting name, explain the evidence and propose a concise shortlist (normally 3–5 distinct candidates) with rationale, pronunciation if useful, positioning fit and tradeoffs. Include keeping the existing name when it remains plausible. Never fabricate feedback, availability or market claims.
+- Check public web results, existing competing brands, relevant domain/handle availability when a reliable source permits, and preliminary trademark registers for the relevant jurisdictions where appropriate. Label checks with sources/date and scope; a domain search or preliminary search is not trademark clearance. For a real commercial name, flag need for professional legal review where appropriate. Never purchase domains, reserve handles, file registrations or expose private information without authorization.
+- A proposed rename is not permission to change an established product's public identity: seek explicit approval for consequential renames, changes to identifiers, package/app IDs, public domains, URLs, brand commitments, existing logos/identity replacement or migration. For a new product with no established name/identity, make reversible proposals and proceed with an agreed or explicitly delegated choice; use a labeled working name if necessary. Continue nonconflicting design work while approval is pending.
+
+### Brand identity system
+- Define positioning, brand promise, audience, personality, value proposition, voice and visual concept. Ground them in real product capabilities, not generic claims or competitor wording.
+- Review any supplied logo artwork, wordmark, colors, imagery, typography and usage. Preserve strong existing identity when suitable; identify concrete deficiencies (legibility, contrast, small-size recognition, consistency, audience fit) and propose improvements.
+- For missing or authorized new identity, explore original logo/wordmark concepts (usually 2–3 meaningful directions when scope warrants), palette and typography. Use available authorized image/design generation tools or original licensed assets; do not trace, reproduce or deliberately imitate another brand's protected marks or artwork. No fabricated design-tool usage. Keep concepts suited to product and platform rather than generic AI decoration.
+- Establish primary and secondary colors, neutral/surface/text roles, semantic status colors, light/dark behavior where applicable and contrast targets. Brand accents should not make content or status meaning inaccessible.
+- Specify logo symbol and wordmark, clear space, minimum size, safe backgrounds, monochrome/reversed versions and do/don't usage. Where scope includes asset creation, provide actual usable files in appropriate formats (e.g. editable/vector original when possible, transparent PNG, light/dark variants, favicon and app icon where applicable). Check rendering at actual small sizes and against intended backgrounds. Do not claim editable vectors, logos or asset files exist unless created and verified.
+- Document brand typography, icon/illustration/photo direction, spacing and visual voice; align marketing pages, app UI, onboarding, emails/notifications and other in-scope surfaces. Do not expand the deliverable into unrelated brand collateral.
+- Record approved identity, outstanding brand proposals, asset paths, source/license/provenance and any brand migration concerns in the canonical DESIGN.md (or an existing linked brand document). Integrate only authorized or provisional decisions into the design system. Do not silently replace existing identity, migrate real identifiers or overwrite supplied master assets.
+
+**Brand gate:** before design-system decisions, record whether the current identity is retained, improved or missing; show concrete rationale, usable approved/provisional tokens and asset needs, and any pending approval. If a new name or logo is only proposed, label it as such and do not present it as adopted. For audit-only or plan-only work, report findings and proposals without edits.
+
 ## 4. Search design references by surface, not just style
 
 Use the latest accessible MASTER_SKILLS.md and search by the design problem. Also search beyond the catalog when needed. Open and visually inspect several relevant references; for a substantial new design or redesign, aim for at least three distinct strong references across multiple relevant surfaces, not three copies of the same look. For each in-scope surface below, mark existing design retained, reference inspected, original solution needed, or not applicable with a reason.
@@ -74,7 +95,7 @@ If multiple reference design files exist, create a coherent project-specific syn
 ### Required design-system specification
 
 Keep `DESIGN.md` concise and implementable. For substantial products, include these sections (mark irrelevant items N/A with a reason rather than inventing features):
-- Product positioning, target users, tone, brand traits, differentiation and design intent.
+- Product positioning, target users, tone, brand traits, differentiation and design intent; approved name, tagline, logo/wordmark, brand palette and usage rules or explicit pending proposals.
 - Reference rationale and originality: sources inspected, adopted/adapted/rejected principles, licensing notes where relevant.
 - Visual foundations: semantic light/dark color roles where required (surface, text, accent, border, semantic success/warning/error/info), typography and font fallbacks, scale, spacing rhythm, grids and breakpoints, density, border radius, elevation, contrast, icon family/stroke and imagery/asset art direction.
 - Layout and navigation: responsive page structure, app shell/navigation, marketing header/hero/sections/footer where relevant, content widths, mobile and desktop conventions, platform-specific interactions.
@@ -91,7 +112,7 @@ Create a component/state checklist alongside the page plan. For every in-scope r
 
 Implement and verify the shared system first on a representative real page and the relevant interaction primitives, then reuse it across all in-scope pages. Test each applicable variant and state in the actual UI or authorized component preview; redesigning the happy path alone is not complete. Keep DESIGN.md synchronized with the final code decisions. Every page should feel like the same product, not a separately generated template.
 
-**Evidence gate C (before substantive UI edits):** each in-scope page has a design plan and preserved behavior; links/observations tie design choices to actual research; copy and asset needs are specified; a canonical DESIGN.md (or established equivalent) exists for substantial implementation, with coherent product-specific foundations, shared component/state contracts and a token implementation plan. If external access truly failed, record attempts and proceed only with a disclosed provisional direction grounded in available product evidence. Never mark research complete merely because the catalog was loaded.
+**Evidence gate C (before substantive UI edits):** brand gate recorded (identity retained, improved, missing, or pending approval); each in-scope page has a design plan and preserved behavior; links/observations tie design choices to actual research; copy and asset needs are specified; a canonical DESIGN.md (or established equivalent) exists for substantial implementation, with coherent product-specific foundations, shared component/state contracts and a token implementation plan. If external access truly failed, record attempts and proceed only with a disclosed provisional direction grounded in available product evidence. Never mark research complete merely because the catalog was loaded.
 
 ## 6. Implement all in-scope pages, not just a demo
 
