@@ -66,15 +66,15 @@ For contributors maintaining the catalog or users needing a manual offline expor
 For substantial design work, the agent must follow the [research-to-design execution playbook](skills/doitwell/references/design-execution.md):
 
 1. Discover the product, users, features, existing screens, technical constraints and DESIGN.md.
-2. Open the browser if available and research competitors or relevant analogues.
+2. Research competitors or relevant analogues using suitable tools; open a browser when live evidence is needed.
 3. Audit the brand: product name, positioning, logo/wordmark, color, typography and identity; propose researched improvements, create original missing assets when in scope, and preserve established branding until consequential changes are approved.
 4. Visually inspect design inspiration by surface: headers, hero, sections, navigation, footer, components, typography, icons, imagery and motion.
 5. If the project has no DESIGN.md, research and synthesize an original project-specific design system, create the canonical file, and map it to actual code tokens and components. If it has one, use or extend that authority within scope.
 6. Produce a product-specific, page-by-page direction including copy, assets, responsive layouts, motion and component states (buttons, dialogs/popups, notifications, loading, errors, empty states and feedback) before UI implementation.
 7. Implement every in-scope page with shared foundations and real functionality.
-8. Open the rendered app, compare, interact, critique, fix and retest. Report sources, route coverage and actual verification limits.
+8. Verify the rendered app using appropriate visual and interaction checks, critique, fix and retest; open a browser when needed. Report sources, route coverage and actual verification limits.
 
-Browser execution is required for visual or live interaction tasks when authorized tools are available: open real references and the running app, inspect and interact, diagnose failures, fix and retest. The skill cannot grant tools or permissions the host has not provided; if access fails, try authorized alternatives and disclose what could not be visually verified. If an agent does not automatically discover installed skills from a plain request, name `$doitwell` or add the persistent project instruction in [project integration](docs/PROJECT_INTEGRATION.md). Do not bypass security audits or install all tools.
+Browser use is conditional, not mandatory for every task: open real references or the running app when live visual or interaction evidence is needed; otherwise use suitable existing evidence or tests. Diagnose failures, fix and retest using the appropriate tools. The skill cannot grant tools or permissions the host has not provided; if access fails, try authorized alternatives and disclose what could not be visually verified. If an agent does not automatically discover installed skills from a plain request, name `$doitwell` or add the persistent project instruction in [project integration](docs/PROJECT_INTEGRATION.md). Do not bypass security audits or install all tools.
 
 ### Give DoItWell design references
 

@@ -1,7 +1,7 @@
 # Greenfield — create a new product or standalone experience
 
 
-**Required shared execution gate:** Read [Design execution](design-execution.md) now. Complete its product/market research, visual browser exploration, page-by-page plan, copy/asset/motion direction and evidence gates A–C before substantive UI changes. Use its route checklist during implementation and browser-led QA loop before completion. A supplied DESIGN.md guides the direction but does not replace research.
+**Required shared execution gate:** Read [Design execution](design-execution.md) now. Complete its product/market research, visual reference exploration (browser when needed), page-by-page plan, copy/asset/motion direction and evidence gates A–C before substantive UI changes. Use its route checklist during implementation and evidence-driven QA loop before completion. A supplied DESIGN.md guides the direction but does not replace research.
 
 If DESIGN.md is absent, create the original project-specific canonical file and implement its tokens/components as mandated by design-execution.md section 5a. Complete the applicable component/state checklist before delivery.
 
