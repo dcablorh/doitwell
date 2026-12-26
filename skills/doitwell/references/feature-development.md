@@ -1,7 +1,7 @@
 # Feature development — add new functionality within a current product
 
 
-**Shared execution gate:** Read the relevant portions of [Design execution](design-execution.md). For substantial new screens, inspect actual product/analogous flows and visual references, plan the feature's copy/assets/motion/states and verify it in a browser/simulator. Use a scaled-down process for narrow fixes; do not redesign unrelated pages.
+**Shared execution gate:** Read the relevant portions of [Design execution](design-execution.md). For substantial new screens, inspect actual product/analogous flows and visual references, plan the feature's copy/assets/motion/states and verify it using appropriate checks, including a browser/simulator when live verification is needed. Use a scaled-down process for narrow fixes; do not redesign unrelated pages.
 
 For substantial new screens without a project design system, establish a compatible canonical DESIGN.md as specified in section 5a; for narrower features, reuse existing foundations and extend only necessary variants and feedback states.
 
