@@ -144,6 +144,42 @@ Implement and verify the shared system first on a representative real page and t
 
 **Evidence gate C (before substantive UI edits):** brand gate recorded (identity retained, improved, missing, or pending approval); when supplied, reference gate completed with source-to-surface mapping; each in-scope page has a design plan and preserved behavior; links/observations tie design choices to actual research; copy and asset needs are specified; a canonical DESIGN.md (or established equivalent) exists for substantial implementation, with coherent product-specific foundations, shared component/state contracts and a token implementation plan. If external access truly failed, record attempts and proceed only with a disclosed provisional direction grounded in available product evidence. Never mark research complete merely because the catalog was loaded.
 
+## 5b. Complete landing-page architecture and conversion flow
+
+When a task includes a new landing page or a full landing-page redesign, design the entire marketing route, not only a polished hero. Start from the audience, product's verified promise, primary conversion goal, brand/design system and observed references. Determine the actual visitor questions in priority order; plan a narrative from discovery to understanding, trust and action. A targeted edit to one section does not authorize unrelated changes.
+
+### Landing-page section inventory
+
+Plan and build the essential regions for a complete conventional landing page: a usable header/navigation, a clear hero, meaningful product/value content, a path to the primary action, and a useful footer. Include any additional sections necessary for the particular product and user journey. Mark every relevant candidate below as included, combined with another section, or not applicable, with a short reason. Never add a section just to make the page longer, and do not fabricate material.
+
+| Section | What it should accomplish |
+|---|---|
+| Header / navigation | Brand identity, meaningful links, clear primary action, mobile menu and accessible interaction; use sticky behavior only when useful |
+| Hero | Distinct, product-specific headline, short explanatory copy, CTA, product visual/demo or other genuine evidence where useful; clear above-the-fold hierarchy on mobile and desktop |
+| Problem and solution / value | Explain the actual problem and why this product solves it, focusing on outcomes rather than generic claims |
+| Product showcase | Show real product UI, workflow, relevant original illustration or demonstration; avoid fake capabilities and generic decorative assets |
+| Features and benefits | Group verified capabilities and their user benefits in a deliberate visual narrative; use format appropriate to the content, not a repetitive card grid by default |
+| How it works | Explain meaningful steps, setup, workflow or onboarding when visitors need them |
+| Use cases / audiences | Clarify who it serves and relevant scenarios; include only genuine product fit |
+| Trust and proof | Actual testimonials, customer logos, case studies, security or reliability evidence, validated metrics and partner information only if authorized and substantiated; otherwise omit or use honest product evidence |
+| Pricing / plans / comparison | Explain verified pricing, tiers and limits when public and relevant; never invent price, discounts, guarantees or competitor comparisons |
+| Integrations / ecosystem / resources | Real integrations, docs, API, download links, guides or compatible platforms when meaningful |
+| FAQ / objections | Answer real decision-blocking questions, including limitations and relevant support; accessible expand/collapse if interactive |
+| Final CTA / conversion | Reinforce value and present a genuine next action such as signup, download, waitlist, contact or demo; connect it to a working route or action |
+| Footer | Brand, useful navigation, contact/support, relevant actual legal/privacy/terms and social links; include copyright where appropriate; do not invent links or policies |
+
+Other sections may be appropriate: product comparison, community, demo video, architecture, eligibility, safety/compliance details, impact, newsletter or contact. Use those only when they answer a visitor's real question. Design a suitable section order and composition for this audience; the inventory is not a rigid template. Research navigation, hero sections, section layouts, product demonstrations, CTAs and footers individually as needed using the catalog and user-supplied references, but adapt the whole page to one distinct brand.
+
+### Build and acceptance
+
+- Define section objective, actual content/copy, source/evidence, visual asset, shared components, interaction/motion, mobile layout and CTA/link destination before implementation. Build all sections marked included; do not stop after the hero or decorate undeveloped placeholders.
+- Establish intentional section rhythm and hierarchy, coherent typography, accessible visual contrast, responsive layout, purposeful animation and consistent imagery. Vary layout according to the meaning of content. Avoid generic repetitive grids, excessive decorative numbering/badges, fake testimonials, irrelevant sections, excessive animation and redundant text.
+- Verify navigation and anchor targets, mobile menu, CTA destinations, forms/validation/feedback, accordion or tabs, footer links and any media. Check sticky elements, zoom/text scaling, keyboard/focus, responsive overflow, reduced motion and loading/performance. Use an authorized browser when live interaction/visual evidence is genuinely needed; other suitable evidence can suffice for individual checks.
+- Use a full-page desktop and mobile review or equivalent sufficient evidence, not hero-only screenshots. Check the complete visitor journey from arrival to conversion and footer. Fix issues and retest. Record missing/blocked content or links honestly rather than presenting a fake complete page.
+- For a plan-only request, deliver the section blueprint and rationale without editing. For narrow fixes, use only the relevant portion.
+
+**Landing-page gate:** every essential section and product-relevant section is intentionally accounted for, implemented when within scope, and verified or clearly marked blocked. All essential navigation, conversion and footer actions work or have explicit limitations. No generic template or hero-only completion.
+
 ## 6. Implement all in-scope pages, not just a demo
 
 Use the selected mode and shared access/security rules. Start with global foundations and a representative vertical slice; render it early, adjust visuals and interactions, then iterate across the remaining in-scope routes. Build original reusable components and meaningful content. Reuse and install specific dependencies only when justified. Wire actual controls, keyboard/focus, responsive navigation, loading/empty/error/success/disabled states, data and permissions. Use verified assets, original content and approved branding. Maintain an explicit route checklist: planned, implemented, visually reviewed, interaction-tested, blocked. No promises of coverage from inspecting one screenshot.
@@ -155,4 +191,4 @@ Use the selected mode and shared access/security rules. Start with global founda
 - Critique against product goals and DESIGN.md, list issues by severity, fix significant problems and re-render/retest affected pages. Repeat this feedback loop until the agreed quality/functional gates pass, or a genuine blocker is documented. A build or lint pass alone is not visual QA.
 - Report actual competitor/reference sources, rationale, asset provenance, routes covered with evidence, tests run, regressions, remaining issues and limitations. Never claim real browsing, visual verification or completion of untested routes. For unrenderable UI, report implementation as visually unverified. Respect read-only audit and plan-only scope.
 
-**Final gate:** research, canonical design-system file and code mapping, covered component states, page/asset/copy direction, in-scope implementation and appropriate visual/functional verification and iteration are evidenced; unverified or blocked work is explicitly marked. Do not call a generic mock or incomplete flow production-ready.
+**Final gate:** landing-page completeness gate (when in scope), research, canonical design-system file and code mapping, covered component states, page/asset/copy direction, in-scope implementation and appropriate visual/functional verification and iteration are evidenced; unverified or blocked work is explicitly marked. Do not call a generic mock or incomplete flow production-ready.
