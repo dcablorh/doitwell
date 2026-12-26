@@ -3,6 +3,8 @@
 
 **Shared execution gate:** Read the relevant portions of [Design execution](design-execution.md). For substantial new screens, inspect actual product/analogous flows and visual references, plan the feature's copy/assets/motion/states and verify it in a browser/simulator. Use a scaled-down process for narrow fixes; do not redesign unrelated pages.
 
+For substantial new screens without a project design system, establish a compatible canonical DESIGN.md as specified in section 5a; for narrower features, reuse existing foundations and extend only necessary variants and feedback states.
+
 ## Objective and boundaries
 Build a complete, coherent feature that belongs to the existing product. Use for new screens, actions, settings, flows, widgets, onboarding steps or other user-facing additions. Do not redesign unrelated surfaces, adopt competing design systems, or expand scope without a reason and authorization.
 
