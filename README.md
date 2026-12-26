@@ -6,7 +6,7 @@ DoItWell helps an agent discover relevant resources, evaluate their usefulness, 
 
 ## Start here
 
-- [Master resource catalog](MASTER_SKILLS.md) — 193 numbered resources as of 2026-12-25, including agent skills, inspiration, UI components, motion, icons, visual assets and testing tools.
+- [Master resource catalog](MASTER_SKILLS.md) — 194 numbered resources as of 2026-12-26, including agent skills, inspiration, UI components, motion, icons, visual assets and testing tools.
 - [DoItWell skill](skills/doitwell/SKILL.md) — the agent's step-by-step research, selection, adaptation and verification process.
 - [Agent instructions](AGENTS.md) — the rules to consult before substantive frontend changes.
 - [Project integration](docs/PROJECT_INTEGRATION.md) — instructions for bringing DoItWell into any codebase.
@@ -123,6 +123,7 @@ Audit-only and planning requests remain read-only. Each mode has its own detaile
 | Visual assets | Lucide, Hugeicons, 3Dicons, Paper Shaders, GetLayers AI |
 | Brand and typography | Fontshare, Huemint, tweakcn, DESIGNmd |
 | Video | Remotion, Jitter, Motion Canvas, Shotreel |
+| Billing and monetization | Senly |
 | Quality control | Laws of UX, Checklist Design, Playwright MCP, Chrome DevTools MCP |
 
 ## Repository layout
