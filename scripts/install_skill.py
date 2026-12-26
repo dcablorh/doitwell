@@ -22,13 +22,13 @@ def main():
         refs.mkdir()
         skill_root = ROOT / "skills/doitwell"
         shutil.copyfile(skill_root / "SKILL.md", stage / "SKILL.md")
-        for filename in ("greenfield.md", "redesign.md", "feature-development.md", "audit-polish.md"):
+        for filename in ("greenfield.md", "redesign.md", "feature-development.md", "audit-polish.md", "design-execution.md"):
             shutil.copyfile(skill_root / "references" / filename, refs / filename)
         shutil.copyfile(ROOT / "MASTER_SKILLS.md", refs / "MASTER_SKILLS.md")
         # Reserve the destination without clobbering an existing directory.
         dest.mkdir()
         shutil.copytree(stage, dest, dirs_exist_ok=True)
-    print(f"Exported skill, four mode playbooks and catalog to {dest}. Configure your agent to use that directory.")
+    print(f"Exported skill, four mode playbooks, design execution playbook and catalog to {dest}. Configure your agent to use that directory.")
 
 if __name__ == "__main__":
     main()
