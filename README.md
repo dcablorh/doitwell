@@ -74,7 +74,7 @@ For substantial design work, the agent must follow the [research-to-design execu
 7. Implement every in-scope page with shared foundations and real functionality.
 8. Open the rendered app, compare, interact, critique, fix and retest. Report sources, route coverage and actual verification limits.
 
-The skill directs agents to use available browser and research tools; it cannot grant tools or permissions the host has not provided. If an agent does not automatically discover installed skills from a plain request, name `$doitwell` or add the persistent project instruction in [project integration](docs/PROJECT_INTEGRATION.md). Do not bypass security audits or install all tools.
+Browser execution is required for visual or live interaction tasks when authorized tools are available: open real references and the running app, inspect and interact, diagnose failures, fix and retest. The skill cannot grant tools or permissions the host has not provided; if access fails, try authorized alternatives and disclose what could not be visually verified. If an agent does not automatically discover installed skills from a plain request, name `$doitwell` or add the persistent project instruction in [project integration](docs/PROJECT_INTEGRATION.md). Do not bypass security audits or install all tools.
 
 ### Give DoItWell design references
 
