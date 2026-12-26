@@ -1909,4 +1909,25 @@ These are primarily static SVG icon families and resources, distinct from the an
 - **Limitations:** The beta package listing and provider claims are not evidence of production readiness, Ghana mobile-money compatibility, compliance or automatic tax/invoicing support. Verify country, currencies, provider permissions, security, webhooks, failure/reconciliation paths and applicable requirements for the intended product.
 - **Verification (2026-12-26):** Official GitHub README retrieved; npm metadata found for core, React and Vue packages. Website could not be retrieved by web search at the time. No package installation, provider integration or payment execution tested.
 
-**Current directory total:** 194 numbered resources and one unresolved earlier source link (https://t.co/DoLOPOKPtl). Senly added on 2026-12-26; no implementation or installation performed.
+**Previous update (2026-12-26):** Senly added as resource 194; no implementation or installation performed.
+
+## 3D Creation and Animation
+
+### 195 — Blender
+- **Repository:** https://github.com/blender/blender
+- **Website:** https://www.blender.org/
+- **Download:** https://www.blender.org/download/
+- **Documentation:** https://docs.blender.org/
+- **Category:** Open-source 3D content creation, rendering and animation application; not an agent instruction skill.
+- **License:** GNU GPL (see Blender's official license information; check third-party asset and add-on terms separately).
+- **Description:** Full 3D production suite for modeling, rigging, animation, simulation, rendering and compositing, with Python scripting support.
+- **Use:** Create original product renders, website hero assets, animated brand illustrations, cinematic launch assets, 3D motion and reusable graphics. Prefer an existing Blender installation or official release when needed; no source-repository clone is necessary for ordinary content creation. Verify hardware, render time, output format, accessibility, file-size budgets and usage rights. Use original or authorized assets only.
+- **Verification (2026-12-26):** Official Blender homepage and feature overview inspected; no installation or rendering executed.
+
+### Animation resource selection guide (existing entries)
+- UI feedback and interface motion: affectUI (026), Motion (031), Ola (029), Anime.js (034), TweenJS (035), Shifty (037), Lottie Web (038).
+- Canvas and spatial graphics: Konva (027), LUME (032), Two.js (039), Blender (195).
+- Programmatic videos and animation assets: Remotion Agent Skills (028), Manim Community (030), gifenc (033), Motion Canvas (036), Lottie Web (038), Blender (195).
+- The fourteen non-Blender links in the supplied animation list resolve to existing catalog entries 026–039. Keep those entries rather than duplicating or installing all resources. Abbreviated paths are interpreted using existing catalog matches; the original social post URLs were not independently recovered.
+
+**Current directory total:** 195 numbered resources and one unresolved earlier source link (https://t.co/DoLOPOKPtl). Blender added and 14 existing animation resources cross-referenced on 2026-12-26; no tools installed or executed.

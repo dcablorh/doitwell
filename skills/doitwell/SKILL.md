@@ -104,6 +104,8 @@ For substantial designs, satisfy evidence gates A–C in the design execution pl
 - Wire components to real application state and backend behavior. Include loading, empty, error, success, disabled, validation and focus states as relevant. Keep core workflows functional.
 - Implement the agreed task rather than stopping at inspiration or a list of links. If the user asks only for recommendations, stop at the recommendation.
 
+For component-level polish, consider the 17 techniques in design-execution.md section 5c, including truthful button feedback, safe undo, patient validation, motion and optical alignment, image loading, readable numbers and forgiving inputs. Select and verify only applicable details; do not force effects or remove safeguards.
+
 ## 6. Review and verify
 
 Verify the rendered app and interactions using suitable evidence; open and interact with it on relevant viewport/device sizes when live verification is needed and tools permit. Capture or record evidence per in-scope route; critique, fix, re-render and retest. A build passing is not visual QA.
