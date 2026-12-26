@@ -1,15 +1,21 @@
 ---
 name: doitwell
-description: "Run one of four product-design and frontend development workflows using the DoItWell master resource catalog: greenfield (new product from scratch), redesign (refresh an existing interface), feature development (add user-facing functionality), or audit and polish (evaluate, prioritize, and refine an existing implementation). Use for websites, mobile apps, dashboards, landing pages, onboarding, UI/UX, design systems, interaction, motion, assets, and reducing generic AI design. Discover, verify, adapt and implement relevant resources; test the actual experience and report limitations."
+description: "Run one of four product-design and frontend development workflows using the DoItWell master resource catalog: greenfield (new product from scratch), redesign (refresh an existing interface), feature development (add user-facing functionality), or audit and polish (evaluate, prioritize, and refine an existing implementation). Use for websites, mobile apps, dashboards, landing pages, onboarding, UI/UX, design systems, interaction, motion, assets, and reducing generic AI design. Trigger on redesign, build, design refresh, DESIGN.md implementation or visual polish requests. Research the product and competitors, actively inspect visual references with browser tools when available, plan every in-scope page, copy, assets and interactions, then implement, render, critique and retest."
 ---
 
 # DoItWell
 
 Use the master resource directory as a research and selection tool, not as a list of mandatory dependencies. The goal is an original, usable, cohesive product with working functionality.
 
+## Non-negotiable design execution contract
+
+DoItWell is a research-to-implementation workflow, not a passive list of bookmarks. For "redesign this", a supplied DESIGN.md, full page/site/app creation or substantial visual work, explicitly load [Design execution](references/design-execution.md) and the selected mode playbook before substantive UI edits. The design execution playbook defines required research, market/competitor review, actual visual browser inspection, page-by-page direction, original copy/assets, motion, and browser-led iteration gates. Do not skip those gates simply because a DESIGN.md exists or a component library is installed. Respect DESIGN.md as the project's authority and research within its direction.
+
+Discover browser/web search/simulator capabilities and use actual visual browsing when available. If unavailable, record attempted tools and use legitimate fallbacks; never pretend research or visual testing occurred. For substantial work keep a concise evidence log and route coverage matrix in existing design docs (or docs/doitwell/research.md). Audit/plan-only is read-only, and narrowly scoped features or fixes use only the relevant portions.
+
 ## 0. Select and load the operating mode
 
-Choose the mode from the user's request and actual project state. Respect an explicit mode unless it conflicts with the task's scope; ask only about consequential ambiguity. Read the selected detailed workflow before implementation. Do not load every reference for a small change.
+Choose the mode from the user's request and actual project state. Respect an explicit mode unless it conflicts with the task's scope; ask only about consequential ambiguity. Read the selected detailed workflow and the applicable design execution stages before implementation. Do not load every reference for a small change.
 
 | Mode | Trigger and scope | Detailed workflow |
 |---|---|---|
@@ -90,6 +96,8 @@ Examples are command patterns, not blanket permissions or verified commands for 
 
 ## 5. Adapt and implement
 
+For substantial designs, satisfy evidence gates A–C in the design execution playbook before editing substantive UI: product truth and inventory, competitor/analogue research, visual references and page/copy/asset/motion plan. Then implement the full in-scope route checklist; do not stop at the hero or one representative page.
+
 - Extract transferable principles: hierarchy, rhythm, layout, interaction mechanics, spacing, color roles, component states, and motion timing. Do not recreate a specific proprietary interface or protected assets without the user's authorization. Create a visually distinctive solution using licensed assets, original code, or existing authorized components.
 - Map the selected idea to the current DESIGN.md or project tokens. Use consistent font, icon family, contrast, spacing, borders, and motion. Avoid decorative filler, gratuitous animation and unnecessary dependencies.
 - Prefer existing framework-native primitives or installed libraries first. Do not add a web-only library to a native project just for its look; implement an appropriate native equivalent.
@@ -97,6 +105,8 @@ Examples are command patterns, not blanket permissions or verified commands for 
 - Implement the agreed task rather than stopping at inspiration or a list of links. If the user asks only for recommendations, stop at the recommendation.
 
 ## 6. Review and verify
+
+Open and interact with the real rendered app on relevant viewport/device sizes when tools permit. Capture or record evidence per in-scope route; critique, fix, re-render and retest. A build passing is not visual QA.
 
 - Run the appropriate build, typecheck, lint and relevant automated tests. Exercise actual primary interactions and edge cases.
 - Inspect the rendered interface at relevant desktop and mobile viewport sizes or device configurations. Check no clipping or unwanted overflow, readable typography, accessible labels and focus, contrast, responsive layout and reduced-motion behavior.
@@ -107,4 +117,4 @@ Examples are command patterns, not blanket permissions or verified commands for 
 
 Use the selected mode’s acceptance criteria plus the common tests above. Report the mode, user-facing outcomes, chosen resources and rationale, what changed, tests actually run and results, remaining risks or blockers, and any decisions made without explicit guidance. Never label a mock, untested path or partial audit as production-ready. Record nontrivial lasting design decisions and relevant licensing notices in existing project documentation where appropriate. If asked to add a new bookmark, update the canonical directory using the user's authorized workflow instead of silently changing the bundled snapshot.
 
-For other coding agents, a project instruction can state: "For substantial user-facing work, select DoItWell’s greenfield, redesign, feature development or audit and polish mode. Read its workflow and consult MASTER_SKILLS.md to select, verify, adapt and test relevant resources. Preserve project design tokens and functionality where applicable; do not install everything." Add or update such project instructions only when requested.
+For other coding agents, a project instruction can state: "For substantial user-facing work, select DoItWell’s greenfield, redesign, feature development or audit and polish mode. Read its workflow and design-execution.md; research the product and market, visually inspect relevant sources, plan coverage and use MASTER_SKILLS.md to select, verify, adapt and test relevant resources. Preserve project design tokens and functionality where applicable; do not install everything." Add or update such project instructions only when requested.
