@@ -31,7 +31,7 @@ An existing project does not turn every task into a redesign. Use audit and poli
 - Read applicable project instructions, DESIGN.md, existing screens, shared components, tokens, dependencies and relevant product requirements.
 - Identify the actual user task, target platform, framework, constraints and specific screen or interaction to improve.
 - Preserve useful existing conventions and working features. For a purely functional backend change, skip design research unless relevant.
-- If no design system exists, derive a compact direction from product needs and existing brand assets; do not arbitrarily replace an established identity.
+- If no DESIGN.md/design system exists, do not wait for the user to provide one. For substantial design tasks, research relevant products and visual/design-system references, synthesize one original direction (never concatenate incompatible or proprietary design files), and create the project's canonical DESIGN.md or established equivalent before major UI implementation. Follow design-execution.md section 5a to define foundations, reusable components, variants, full interaction/feedback states, motion, copy and responsive rules, and map them to real code tokens. Preserve existing identity and existing design authority where applicable.
 
 ## 2. Locate the latest accessible catalog
 
@@ -96,7 +96,7 @@ Examples are command patterns, not blanket permissions or verified commands for 
 
 ## 5. Adapt and implement
 
-For substantial designs, satisfy evidence gates A–C in the design execution playbook before editing substantive UI: product truth and inventory, competitor/analogue research, visual references and page/copy/asset/motion plan. Then implement the full in-scope route checklist; do not stop at the hero or one representative page.
+For substantial designs, satisfy evidence gates A–C in the design execution playbook before editing substantive UI: product truth and inventory, competitor/analogue research, visual references and page/copy/asset/motion plan. Then implement the full in-scope route and component/state checklists; do not stop at the hero or one representative page. Include real notification, loading, validation, modal/popover, empty/error, success, disabled and focus states wherever applicable. Keep the design-system file synchronized with implementation.
 
 - Extract transferable principles: hierarchy, rhythm, layout, interaction mechanics, spacing, color roles, component states, and motion timing. Do not recreate a specific proprietary interface or protected assets without the user's authorization. Create a visually distinctive solution using licensed assets, original code, or existing authorized components.
 - Map the selected idea to the current DESIGN.md or project tokens. Use consistent font, icon family, contrast, spacing, borders, and motion. Avoid decorative filler, gratuitous animation and unnecessary dependencies.
