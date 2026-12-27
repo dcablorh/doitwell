@@ -1,8 +1,8 @@
 # DoItWell
 
-**A living design and development resource hub for AI coding agents.**
+**One skill brings 18 professional roles into your coding agent’s workflow, from product strategy and branding through frontend implementation and visual review.**
 
-DoItWell helps an agent discover relevant resources, evaluate their usefulness, customize them to your product, implement working interfaces, and verify the result. It is a curated knowledge base and workflow, not an application or a package that installs every library.
+Ask DoItWell to transform an entire product or focus on a specific screen, feature or audit. The same agent carries decisions between disciplines and checks the result. Full builds cover all applicable roles. Smaller tasks use the relevant subset.
 
 ## Start here
 
@@ -60,6 +60,35 @@ If update discovery cannot access the private repository, rerun the original ins
 DoItWell reuses existing dependencies first, reads official documentation and inspiration remotely, then installs only what a task actually needs. It prefers skill installers, component registries, package managers, MCP connections and individual source files over cloning external repositories. Full clones are a last resort, not a setup step.
 
 For contributors maintaining the catalog or users needing a manual offline export, a checkout and `python3 scripts/install_skill.py --dest ./exported-skills/doitwell` remain optional. See [project integration](docs/PROJECT_INTEGRATION.md).
+
+## The 18 roles
+
+The [role instructions and verification checks](skills/doitwell/SKILL.md#how-the-18-roles-work-together) ship inside the skill. Each role contributes to the same product and shared design system.
+
+| Role | Responsibility |
+|---|---|
+| Product Strategist | Define the audience, primary job, value proposition and success condition. |
+| Market Researcher | Compare relevant alternatives and actual customer language. |
+| Brand Strategist | Assess the name, positioning, voice and differentiation. |
+| Creative Director | Choose the overall concept and a memorable product-specific moment. |
+| Brand Designer | Develop or refine the mark, wordmark, palette and identity rules within scope. |
+| Art Director | Direct image subjects, crops, type treatments, composition and visual rhythm. |
+| Product Designer | Map the end-to-end journey and prioritize screens and states. |
+| UX Designer | Organize navigation, content, task steps and recovery paths. |
+| Copywriter | Write headlines, actions, instructions and feedback in the brand voice. |
+| UI Designer | Compose responsive screens with clear hierarchy and component variants. |
+| Design System Engineer | Map DESIGN.md decisions to shared themes, tokens and reusable primitives. |
+| Interaction Designer | Define triggers, state changes, cancellation and recovery for each key control. |
+| Motion Designer | Set motion purpose, timing, easing, interruption and reduced-motion behavior. |
+| Frontend Developer | Build the responsive experience with real data, actions, validation and routing. |
+| Accessibility Specialist | Check semantics, accessible names, contrast, focus order and announcements. |
+| Performance Engineer | Identify costly images, fonts, scripts and rendering work. |
+| QA Engineer | Test critical and edge cases across affected routes, roles and devices. |
+| Design Critic | Review the rendered work independently of the chosen concept against the brief and curated references. |
+
+For example, on a quote comparison screen, the Product Designer defines how buyers compare offers. The Interaction Designer specifies what happens when buyers change the sorting criterion. The Frontend Developer connects it to the data. QA checks the result, and the Design Critic checks whether buyers can see why the top offer changed.
+
+DoItWell reports the evidence behind its decisions, what it tested and any limits on verification. Tool access depends on your coding environment. The roles run as responsibilities of one agent.
 
 ## What happens when you say “redesign this”?
 
