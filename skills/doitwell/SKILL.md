@@ -5,7 +5,9 @@ description: "Run one of four product-design and frontend development workflows 
 
 # DoItWell
 
-## Creative priority for new sites and substantial redesigns
+## Creative standard across projects
+
+Default to the level of craft seen in curated design galleries, even for a short prompt. Use [the gallery comparison in section 4b](references/design-execution.md#compare-against-work-you-would-put-in-a-design-gallery) to select specific examples, translate their strongest qualities to this product and compare the rendered result at matching sizes. Fix the most important visible gaps and show the user real previews when possible. Keep scope proportional to the request.
 
 When building a landing page or responding to “generic”, “raw” or similar feedback, start with [creative direction and visual trials](references/design-execution.md#4b-creative-direction-and-visual-trials). Explore three distinct ideas, visually compare the strongest two when possible, then build the selected direction around a product-specific focal image or live demonstration, expressive typography and meaningful interaction. Compose mobile and desktop deliberately. Review the first screen and full scroll, revise interchangeable layouts and verify motion before claiming it works. Use the section list to catch omissions after developing the concept. Keep operational screens clear and efficient.
 
