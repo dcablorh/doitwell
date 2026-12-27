@@ -5,6 +5,10 @@ description: "Run one of four product-design and frontend development workflows 
 
 # DoItWell
 
+## Creative priority for new sites and substantial redesigns
+
+When building a landing page or responding to “generic”, “raw” or similar feedback, start with [creative direction and visual trials](references/design-execution.md#4b-creative-direction-and-visual-trials). Explore three distinct ideas, visually compare the strongest two when possible, then build the selected direction around a product-specific focal image or live demonstration, expressive typography and meaningful interaction. Compose mobile and desktop deliberately. Review the first screen and full scroll, revise interchangeable layouts and verify motion before claiming it works. Use the section list to catch omissions after developing the concept. Keep operational screens clear and efficient.
+
 Use the master resource directory as a research and selection tool, not as a list of mandatory dependencies. The goal is an original, usable, cohesive product with working functionality.
 
 ## Non-negotiable design execution contract

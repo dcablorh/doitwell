@@ -97,11 +97,46 @@ A user-provided link is not blanket permission to recreate a proprietary softwar
 
 **Reference gate (when references are supplied):** inspect or document blockage for every relevant input, create the source-to-surface mapping, resolve conflicts into one product-specific visual system, and carry the chosen principles into page plans and visual QA. Do not merely list the URLs or vaguely say "inspired by them".
 
+## 4b. Creative direction and visual trials
+
+For a new landing page, major visual redesign or feedback such as “too generic”, “raw” or “make it stand out”, run this process before committing to a layout. Work within the approved brand and explicit references. Keep targeted fixes and read-only reviews within scope.
+
+### Explore visibly different ideas
+
+1. Find the moment that makes the product valuable. Describe what a visitor should see, understand and want to try within the first screen. Pick a concrete visual subject, an action and the change it produces. Remove any introductory slogan that could sell five unrelated products.
+2. Develop three short concepts that differ in composition, image subject or medium, typography and interaction. Color swaps and font swaps alone count as one idea. For a fixed design direction, explore alternative compositions inside that direction. Select two promising candidates and, where rendering tools permit, make lightweight visual studies with real copy at phone and desktop widths. A rough contact sheet, design-tool frame or disposable HTML prototype is sufficient. Keep exploratory work separate from shipping code. Compare the rendered studies for clarity, originality, product relevance and feasibility. Pick the stronger direction autonomously unless the user wants to choose. If visual tools are unavailable, describe the alternatives honestly and leave visual selection unverified.
+3. Identify a recurring visual idea that connects the header, hero, demonstration and closing action. Borrow techniques from relevant photography, editorial work, industrial design, illustration or motion graphics where useful. Explain the choice in one sentence in the design notes. Avoid applying the same default aesthetic across projects.
+
+### Art direct the actual assets and typography
+
+- Compose navigation, headline, primary action and visual subject together. Design the wordmark scale, menu spacing, mobile menu and sticky behavior deliberately. At phone widths, bring a meaningful part of the subject into the first view whenever practical. Recompose the scene, crop and type for narrow screens. Avoid pushing the entire visual below a tall copy stack or shrinking a desktop dashboard until its labels disappear.
+- Produce the strongest visual early. Use approved product imagery, purpose-shot or licensed photography, original generated art, a custom illustration, a 3D render or a working product demonstration that expresses the idea. For image-driven directions, actually source or generate the selected imagery with available tools. Brief subject, camera angle, focal point, materials, lighting, negative space for live text, aspect ratios and responsive crops. Inspect the result at final sizes and replace weak, irrelevant or distorted assets. Keep essential copy and controls live. Provide optimized assets, alt text where meaningful and a stable fallback. If a source is unavailable, choose a feasible original treatment or report the missing asset. A gradient behind small text cards cannot stand in for a planned focal image.
+- Audition type with the actual headline, labels, numerals and body copy. Compare font character, weight, width, line breaks and spacing at real sizes. Choose a distinctive, legible display treatment and a compatible reading face or family. Verify licenses, loaded fonts, fallback metrics, currency symbols, contrast and mobile legibility. Avoid automatic serif italics or giant bold sans as a shortcut to personality.
+- Design the full scroll as a sequence. Let one section show a workflow, another reveal an outcome, and another answer a genuine objection. Merge redundant blocks. Vary composition, scale and density where the content changes. Use white space to connect related elements. At thumbnail scale, check for repeated bands of heading, paragraph, divider or interchangeable cards. Rework monotonous stretches.
+
+### Give the visitor something meaningful to do
+
+Design one memorable product-specific interaction when it helps comprehension. Specify the trigger, initial state, visible response, completion, replay or reset, and what the visitor learns. Make cause and effect easy to follow. Coordinate motion timing with the interaction, then refine focus, press, hover, progress and recovery. Provide tap and keyboard paths, a reduced-motion equivalent and a useful still view. Avoid scroll hijacking, mandatory intros and a repeated fade-up on every block. Prefer platform-native motion when it delivers the concept.
+
+For example, a marketplace for competing quotes might turn a request into comparable offers in the hero. A visitor switches between total cost and delivery speed, sees the recommended offer change with an explanation, then follows the chosen terms into a receipt. Use clearly labeled illustrative data for a demo. On mobile, keep the comparison and outcome legible without a miniature desktop screenshot. This illustrates the reasoning only. Invent a different interaction for a different product.
+
+### Critique the rendered work before expanding it
+
+Inspect the first viewport, a representative interaction and the full scroll at phone and desktop sizes using appropriate evidence. Use a browser when needed. Check motion with a live interaction, recording or relevant tests. Static images alone cannot verify animation.
+
+- **Brand swap test.** Hide the logo. If another business could use the composition, imagery and copy unchanged, rebuild the central idea around this product.
+- **First view test.** Can a new visitor name the product benefit, see the subject and find the primary action? If the hero feels empty, revisit composition and image scale before adding decoration.
+- **Scroll test.** Does each section add useful information or a distinct visual experience? Consolidate repeated panels and remove filler.
+- **Interaction test.** Can visitors understand the change they caused, use it on touch and keyboard, and get the same information with reduced motion?
+- **Finish test.** Check actual font loading, wrapping, crops, image quality, alignment, contrast, responsiveness, layout shifts and interaction latency. Rework weak areas, render again and compare against the earlier version. If the user rejected the first design as generic, change the failing concept or composition before cosmetic polish.
+
+Report the chosen direction, strongest visual, useful interaction and what changed after visual review. Include actual preview evidence when available and identify any untested behavior. Checklist completion alone cannot establish visual quality.
+
 ## 5. Create the plan, content and asset direction before coding
 
 Create a concise brief/matrix in the project's existing design documentation or, for substantial work without an equivalent, docs/doitwell/research.md. For planning/audit-only requests keep outputs read-only unless asked to write files. A single document can cover product truth, competitor notes, references, page plan and verification matrix. Use source URLs and dates and actual observations, optionally link to authorized local screenshots. Avoid lengthy unused documents.
 
-- Propose a coherent design direction anchored to product and DESIGN.md. When no direction has been specified, compare two genuinely different approaches for a major redesign and choose one based on product fit, not trendiness. No unnecessary approval pause for reversible choices.
+- Propose a coherent design direction anchored to product and DESIGN.md. Use section 4b's visual trials for major design work and choose the strongest concept for the product. No unnecessary approval pause for reversible choices.
 - Specify typefaces and hierarchy, color roles, contrast, grids, spacing, responsive layout, imagery, icon style, component anatomy, states, motion and accessibility. Define shared system first; do not invent a separate visual style on each page.
 - Make a page-by-page blueprint: route/role, user objective, section/component sequence, primary and secondary actions, real data and state needs, copy, required visual assets, motion and responsive behavior, source/reference and acceptance check. Marketing pages need a clear positioning-led hero, appropriate proof, useful content and an intentional footer where relevant; app pages need task-centered navigation and comprehensible states. Do not mechanically add every section to every page.
 - Write actual copy from the product truth sheet: audience language, headline and supporting copy, CTA labels, navigation, forms, error/empty/loading/success states, help text and metadata as appropriate. Explain outcomes rather than generic superlatives; no fake proof, filler badges, generic claims or competitor copy. Verify claims, pricing, compliance and integrations.
@@ -150,7 +185,7 @@ When a task includes a new landing page or a full landing-page redesign, design 
 
 ### Landing-page section inventory
 
-Plan and build the essential regions for a complete conventional landing page: a usable header/navigation, a clear hero, meaningful product/value content, a path to the primary action, and a useful footer. Include any additional sections necessary for the particular product and user journey. Mark every relevant candidate below as included, combined with another section, or not applicable, with a short reason. Never add a section just to make the page longer, and do not fabricate material.
+Use section 4b to establish an original visual concept first. Treat the inventory as a coverage check after composing the story. Plan and build the essential regions for a complete conventional landing page: a usable header/navigation, a clear hero, meaningful product/value content, a path to the primary action, and a useful footer. Include any additional sections necessary for the particular product and user journey. Mark every relevant candidate below as included, combined with another section, or not applicable, with a short reason. Never add a section just to make the page longer, and do not fabricate material.
 
 | Section | What it should accomplish |
 |---|---|
