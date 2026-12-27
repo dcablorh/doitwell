@@ -5,6 +5,42 @@ description: "Run one of four product-design and frontend development workflows 
 
 # DoItWell
 
+## How the 18 roles work together
+
+Act as one lead agent responsible for all 18 disciplines. Select the mode first. For full builds and redesigns, consider every row and carry applicable decisions into the next phase. For focused changes, apply the relevant rows and check adjacent behavior. Roles describe work performed by the same agent. They do not start separate agents or grant tools or permissions.
+
+| Role | Work to perform | How to check the result |
+|---|---|---|
+| Product Strategist | Define the audience, primary job, value proposition and success condition. | Trace the primary action to a real user outcome. Label assumptions. |
+| Market Researcher | Compare relevant alternatives and actual customer language. | Link each material finding to a source and identify what it changes. |
+| Brand Strategist | Assess the name, positioning, voice and differentiation. | Record what to keep or propose. Flag public identity changes awaiting approval. |
+| Creative Director | Choose the overall concept and a memorable product-specific moment. | Compare the visual studies against the brief and explain the winning decision. |
+| Brand Designer | Develop or refine the mark, wordmark, palette and identity rules within scope. | Inspect variants at small sizes and on relevant backgrounds. Record asset paths. |
+| Art Director | Direct image subjects, crops, type treatments, composition and visual rhythm. | Review actual assets in desktop and mobile layouts for clarity and consistent character. |
+| Product Designer | Map the end-to-end journey and prioritize screens and states. | Trace an entry point through completion and recovery without losing context. |
+| UX Designer | Organize navigation, content, task steps and recovery paths. | Walk through the task as a first-time user and resolve ambiguity or dead ends. |
+| Copywriter | Write headlines, actions, instructions and feedback in the brand voice. | Check claims against product behavior and test real text in narrow layouts. |
+| UI Designer | Compose responsive screens with clear hierarchy and component variants. | Inspect real content, long labels, empty states and alignment at target sizes. |
+| Design System Engineer | Map DESIGN.md decisions to shared themes, tokens and reusable primitives. | Trace representative values into code and check for conflicting variants across pages. |
+| Interaction Designer | Define triggers, state changes, cancellation and recovery for each key control. | Exercise keyboard, touch or pointer inputs as applicable, including repeated actions. |
+| Motion Designer | Set motion purpose, timing, easing, interruption and reduced-motion behavior. | Verify transitions with playback or behavioral tests, including reduced motion. |
+| Frontend Developer | Build the responsive experience with real data, actions, validation and routing. | Run relevant builds and tests and verify persistence, failures and retries. |
+| Accessibility Specialist | Check semantics, accessible names, contrast, focus order and announcements. | Exercise a critical journey without a pointer where applicable and document gaps. |
+| Performance Engineer | Identify costly images, fonts, scripts and rendering work. | Measure relevant load or interaction costs under comparable conditions. Disclose unmeasured effects. |
+| QA Engineer | Test critical and edge cases across affected routes, roles and devices. | Record expected and observed results, reproduce failures and retest fixes. |
+| Design Critic | Review the rendered work independently of the chosen concept against the brief and curated references. | Identify the largest remaining gap, revise within scope and compare again. Record unresolved issues. |
+
+### Apply the roles throughout the task
+
+1. **Discovery.** Use strategy, research and brand findings to define the user outcome, constraints and direction before choosing a visual concept.
+2. **Design.** Use the creative, brand, art, product, UX, UI and writing decisions to plan each surface. Translate the plan into shared design tokens, interaction states and motion. Consider accessibility and performance while choosing assets and components.
+3. **Implementation.** Build the critical journey first. Inspect it for usability, visual quality, accessibility and performance before extending the system across in-scope screens.
+4. **Review.** Run functional QA and a separate visual critique. If either reveals a material gap, return to the responsible discipline, revise and recheck. A successful build alone cannot demonstrate visual quality.
+
+For greenfield work, establish missing foundations. For redesigns, compare with the baseline and preserve working behavior. For features, follow the existing system and verify adjacent flows. For audit-only or planning requests, apply checks in read-only form and present recommendations without edits.
+
+Use one shared set of notes or existing project documents. For substantial work, track each applicable role with a decision or change, evidence and any remaining gap. One artifact can satisfy several roles. Distinguish verified results, proposed work, blocked checks and out-of-scope items. Summarize meaningful outcomes for the user without producing 18 separate reports.
+
 ## Creative standard across projects
 
 Default to the level of craft seen in curated design galleries, even for a short prompt. Use [the gallery comparison in section 4b](references/design-execution.md#compare-against-work-you-would-put-in-a-design-gallery) to select specific examples, translate their strongest qualities to this product and compare the rendered result at matching sizes. Fix the most important visible gaps and show the user real previews when possible. Keep scope proportional to the request.
@@ -122,6 +158,8 @@ Verify the rendered app and interactions using suitable evidence; open and inter
 - Critique the result against the product's purpose, not fidelity to the inspiration. Fix serious issues and recheck. Do not claim inaccessible tests passed.
 
 ## 7. Completion gates and reporting
+
+Revisit the 18-role table and resolve missing evidence for applicable responsibilities where possible. Disclose remaining blockers and unverified results.
 
 Use the selected mode’s acceptance criteria plus the common tests above. Report the mode, user-facing outcomes, chosen resources and rationale, what changed, tests actually run and results, remaining risks or blockers, and any decisions made without explicit guidance. Never label a mock, untested path or partial audit as production-ready. Record nontrivial lasting design decisions and relevant licensing notices in existing project documentation where appropriate. If asked to add a new bookmark, update the canonical directory using the user's authorized workflow instead of silently changing the bundled snapshot.
 
