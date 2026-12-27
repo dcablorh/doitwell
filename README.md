@@ -76,6 +76,10 @@ For substantial design work, the agent must follow the [research-to-design execu
 
 Browser use is conditional, not mandatory for every task: open real references or the running app when live visual or interaction evidence is needed; otherwise use suitable existing evidence or tests. Diagnose failures, fix and retest using the appropriate tools. The skill cannot grant tools or permissions the host has not provided; if access fails, try authorized alternatives and disclose what could not be visually verified. If an agent does not automatically discover installed skills from a plain request, name `$doitwell` or add the persistent project instruction in [project integration](docs/PROJECT_INTEGRATION.md). Do not bypass security audits or install all tools.
 
+### Creative direction
+
+For major redesigns and new landing pages, DoItWell explores three concepts and compares two visual studies when rendering tools are available. It develops the strongest idea through imagery, typography, responsive composition and a useful product interaction. The [visual review](skills/doitwell/references/design-execution.md#4b-creative-direction-and-visual-trials) checks whether the first screen communicates the product and whether the rest of the page earns the visitor's attention.
+
 ### Complete landing pages
 
 For landing-page builds and full redesigns, DoItWell plans the whole visitor journey and accounts for all needed sections: navigation, hero, product showcase, value/features, how it works, relevant audiences, authentic proof, pricing or FAQ when appropriate, final CTA and footer. It builds and verifies every included section and avoids fabricated claims, irrelevant filler and hero-only delivery. The section inventory adapts to the product rather than imposing one generic template.
