@@ -78,6 +78,8 @@ Browser use is conditional, not mandatory for every task: open real references o
 
 ### Creative direction
 
+The default standard is the craftsmanship of curated projects on Refero Styles and other design galleries. DoItWell selects specific examples relevant to the product, compares actual renders at similar sizes, addresses visible gaps and shares preview evidence when available. You can supply your own references or leave selection to the agent.
+
 For major redesigns and new landing pages, DoItWell explores three concepts and compares two visual studies when rendering tools are available. It develops the strongest idea through imagery, typography, responsive composition and a useful product interaction. The [visual review](skills/doitwell/references/design-execution.md#4b-creative-direction-and-visual-trials) checks whether the first screen communicates the product and whether the rest of the page earns the visitor's attention.
 
 ### Complete landing pages
