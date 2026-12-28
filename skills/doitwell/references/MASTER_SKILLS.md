@@ -1930,4 +1930,18 @@ These are primarily static SVG icon families and resources, distinct from the an
 - Programmatic videos and animation assets: Remotion Agent Skills (028), Manim Community (030), gifenc (033), Motion Canvas (036), Lottie Web (038), Blender (195).
 - The fourteen non-Blender links in the supplied animation list resolve to existing catalog entries 026–039. Keep those entries rather than duplicating or installing all resources. Abbreviated paths are interpreted using existing catalog matches; the original social post URLs were not independently recovered.
 
-**Current directory total:** 195 numbered resources and one unresolved earlier source link (https://t.co/DoLOPOKPtl). Blender added and 14 existing animation resources cross-referenced on 2026-12-26; no tools installed or executed.
+## Interface Interaction References
+
+### 196 — Open UI
+- **Repository:** https://github.com/21ar/open-ui
+- **Original link:** https://t.co/m7JPvgWn35
+- **AI guide:** https://github.com/21ar/open-ui/blob/main/AI.md
+- **Search index:** https://github.com/21ar/open-ui/blob/main/guides/index.json
+- **Category:** UI interaction reference gallery and design guides for designers and coding agents.
+- **Description:** Catalog of over 2,500 interactions across 500+ apps, covering gesture-based flows, website effects, transitions, motion studies, storyboards and Swift snippets.
+- **Best for:** Onboarding, navigation, financial workflows, bottom sheets, loading, validation, notifications, success and error feedback, scroll-driven sections and microinteractions.
+- **Usage:** Read AI.md, select one or two related entries through the index, and inspect the relevant recordings and DESIGN.md guides. Identify trigger, persistent anchors, intermediate states, interruption and cancellation, commit behavior, movement and settling. Adapt the pattern to existing brand tokens and platform-native components using original implementation and assets. Test touch, keyboard, focus, rapid input and reduced motion; report the actual reference codes and checks.
+- **Rights and safety:** Treat recordings, logos, snippets and third-party interface assets as reference material. Verify applicable licenses before reuse; do not assume archived examples are licensed for redistribution. No installation or full repository clone is required for research.
+- **Verification (2026-12-28):** Public README and AI guide reviewed; no code or media installed or executed.
+
+**Current directory total:** 196 numbered resources and one unresolved earlier source link (https://t.co/DoLOPOKPtl). Open UI added on 2026-12-28; no tools installed or executed.

@@ -99,12 +99,14 @@ Search by problem, platform and desired effect, not merely a fashionable library
 | Dashboard, settings, forms, data | shadcn, No Slop UI, Interface Design, Evil Charts, Component Gallery |
 | AI agent workflows | affectUI, approval, execution trace |
 | Native mobile onboarding | Mobbin, AppShot, Illustrated Motion Apps, native, 60fps |
-| Motion and state changes | Motion, Emil Kowalski, Transitions, easing, Lottie |
+| Motion and state changes | Open UI, Motion, Emil Kowalski, Transitions, easing, Lottie |
 | Icons and illustrations | Lucide, Hugeicons, 3dicons, Storyset, Kitbitz |
 | Color, typography, system | Hallmark, DESIGNmd, Fontshare, Huemint, tweakcn |
 | Cinematic visuals | GetLayers, Scrolltide, Paper Shaders, Spline |
 | Quality review | Impeccable, Laws of UX, Checklist Design, Playwright, DevTools |
 | Video and launch assets | Remotion, Jitter, Motion Canvas, Refs |
+
+For substantial interaction work, consider Open UI (catalog entry 196). Read its AI guide and look up relevant examples by app or interaction tag, inspect the recordings and design notes, then translate the observed behavior into the product’s own components and design tokens. Test interrupted input, keyboard and touch paths, and reduced motion. No source clone or installation is needed for this research.
 
 A single coherent resource may be enough. Do not force every category into a task.
 

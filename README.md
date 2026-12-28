@@ -6,7 +6,7 @@ Ask DoItWell to transform an entire product or focus on a specific screen, featu
 
 ## Start here
 
-- [Master resource catalog](MASTER_SKILLS.md) — 195 numbered resources as of 2026-12-26, including agent skills, inspiration, UI components, motion, icons, visual assets and testing tools.
+- [Master resource catalog](MASTER_SKILLS.md) — 196 numbered resources as of 2026-12-28, including agent skills, inspiration, UI components, motion, icons, visual assets and testing tools.
 - [DoItWell skill](skills/doitwell/SKILL.md) — the agent's step-by-step research, selection, adaptation and verification process.
 - [Agent instructions](AGENTS.md) — the rules to consult before substantive frontend changes.
 - [Project integration](docs/PROJECT_INTEGRATION.md) — instructions for bringing DoItWell into any codebase.
